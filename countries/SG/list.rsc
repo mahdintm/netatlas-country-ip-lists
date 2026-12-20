@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/sg
 # Data: https://netatlas.negincloud.com/json_lists/sg.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1766 | IPv6 prefixes: 486
+# IPv4 prefixes: 1767 | IPv6 prefixes: 486
 /ip firewall address-list remove [/ip firewall address-list find list=SG]
 /ip firewall address-list
 :do { add address=1.21.224.0/19 list=SG} on-error={}
@@ -971,6 +971,7 @@
 :do { add address=140.184.32.0/19 list=SG} on-error={}
 :do { add address=141.229.80.0/23 list=SG} on-error={}
 :do { add address=141.229.122.0/23 list=SG} on-error={}
+:do { add address=141.229.222.0/23 list=SG} on-error={}
 :do { add address=142.70.0.0/16 list=SG} on-error={}
 :do { add address=142.79.192.0/19 list=SG} on-error={}
 :do { add address=142.91.96.0/21 list=SG} on-error={}

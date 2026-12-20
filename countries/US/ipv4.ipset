@@ -27240,7 +27240,11 @@ add us_ipv4 206.190.220.0/22 -exist
 add us_ipv4 206.190.224.0/21 -exist
 add us_ipv4 206.190.240.0/20 -exist
 add us_ipv4 206.191.64.0/18 -exist
-add us_ipv4 206.191.128.0/17 -exist
+add us_ipv4 206.191.128.0/19 -exist
+add us_ipv4 206.191.160.0/22 -exist
+add us_ipv4 206.191.168.0/21 -exist
+add us_ipv4 206.191.176.0/20 -exist
+add us_ipv4 206.191.192.0/18 -exist
 add us_ipv4 206.192.0.0/15 -exist
 add us_ipv4 206.194.0.0/16 -exist
 add us_ipv4 206.195.0.0/19 -exist

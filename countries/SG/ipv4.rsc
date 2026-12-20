@@ -967,6 +967,7 @@ add list="sg_ipv4" address=139.59.0.0/16
 add list="sg_ipv4" address=140.184.32.0/19
 add list="sg_ipv4" address=141.229.80.0/23
 add list="sg_ipv4" address=141.229.122.0/23
+add list="sg_ipv4" address=141.229.222.0/23
 add list="sg_ipv4" address=142.70.0.0/16
 add list="sg_ipv4" address=142.79.192.0/19
 add list="sg_ipv4" address=142.91.96.0/21

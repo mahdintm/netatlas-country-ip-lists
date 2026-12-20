@@ -27241,7 +27241,11 @@ add list="us_ipv4" address=206.190.220.0/22
 add list="us_ipv4" address=206.190.224.0/21
 add list="us_ipv4" address=206.190.240.0/20
 add list="us_ipv4" address=206.191.64.0/18
-add list="us_ipv4" address=206.191.128.0/17
+add list="us_ipv4" address=206.191.128.0/19
+add list="us_ipv4" address=206.191.160.0/22
+add list="us_ipv4" address=206.191.168.0/21
+add list="us_ipv4" address=206.191.176.0/20
+add list="us_ipv4" address=206.191.192.0/18
 add list="us_ipv4" address=206.192.0.0/15
 add list="us_ipv4" address=206.194.0.0/16
 add list="us_ipv4" address=206.195.0.0/19

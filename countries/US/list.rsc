@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/us
 # Data: https://netatlas.negincloud.com/json_lists/us.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 30261 | IPv6 prefixes: 10824
+# IPv4 prefixes: 30265 | IPv6 prefixes: 10836
 /ip firewall address-list remove [/ip firewall address-list find list=US]
 /ip firewall address-list
 :do { add address=1.178.0.0/23 list=US} on-error={}
@@ -27245,7 +27245,11 @@
 :do { add address=206.190.224.0/21 list=US} on-error={}
 :do { add address=206.190.240.0/20 list=US} on-error={}
 :do { add address=206.191.64.0/18 list=US} on-error={}
-:do { add address=206.191.128.0/17 list=US} on-error={}
+:do { add address=206.191.128.0/19 list=US} on-error={}
+:do { add address=206.191.160.0/22 list=US} on-error={}
+:do { add address=206.191.168.0/21 list=US} on-error={}
+:do { add address=206.191.176.0/20 list=US} on-error={}
+:do { add address=206.191.192.0/18 list=US} on-error={}
 :do { add address=206.192.0.0/15 list=US} on-error={}
 :do { add address=206.194.0.0/16 list=US} on-error={}
 :do { add address=206.195.0.0/19 list=US} on-error={}
@@ -31375,6 +31379,15 @@
 :do { add address=2602:81f:d000::/44 list=US} on-error={}
 :do { add address=2602:81f:e000::/44 list=US} on-error={}
 :do { add address=2602:81f:f000::/44 list=US} on-error={}
+:do { add address=2602:f211::/40 list=US} on-error={}
+:do { add address=2602:f213::/40 list=US} on-error={}
+:do { add address=2602:f214::/36 list=US} on-error={}
+:do { add address=2602:f215::/40 list=US} on-error={}
+:do { add address=2602:f216::/40 list=US} on-error={}
+:do { add address=2602:f217::/40 list=US} on-error={}
+:do { add address=2602:f219::/40 list=US} on-error={}
+:do { add address=2602:f21a::/40 list=US} on-error={}
+:do { add address=2602:f21b::/40 list=US} on-error={}
 :do { add address=2602:f21c::/40 list=US} on-error={}
 :do { add address=2602:f21d::/36 list=US} on-error={}
 :do { add address=2602:f21f::/40 list=US} on-error={}
@@ -35067,6 +35080,7 @@
 :do { add address=2604:f2c0::/32 list=US} on-error={}
 :do { add address=2604:f300::/32 list=US} on-error={}
 :do { add address=2604:f340::/32 list=US} on-error={}
+:do { add address=2604:f380::/32 list=US} on-error={}
 :do { add address=2604:f3c0::/32 list=US} on-error={}
 :do { add address=2604:f400::/32 list=US} on-error={}
 :do { add address=2604:f440::/32 list=US} on-error={}
@@ -35101,6 +35115,7 @@
 :do { add address=2604:fd80::/32 list=US} on-error={}
 :do { add address=2604:fdc0::/32 list=US} on-error={}
 :do { add address=2604:fe00::/32 list=US} on-error={}
+:do { add address=2604:fe40::/32 list=US} on-error={}
 :do { add address=2604:fe80::/32 list=US} on-error={}
 :do { add address=2604:fec0::/32 list=US} on-error={}
 :do { add address=2604:ff00::/32 list=US} on-error={}
@@ -38187,6 +38202,7 @@
 :do { add address=2620:7:4000::/48 list=US} on-error={}
 :do { add address=2620:7:6000::/44 list=US} on-error={}
 :do { add address=2620:7:8000::/48 list=US} on-error={}
+:do { add address=2620:7:a000::/48 list=US} on-error={}
 :do { add address=2620:7:c000::/48 list=US} on-error={}
 :do { add address=2620:7:e000::/48 list=US} on-error={}
 :do { add address=2620:8:4300::/48 list=US} on-error={}

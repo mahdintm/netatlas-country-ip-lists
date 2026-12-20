@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/do
 # Data: https://netatlas.negincloud.com/json_lists/do.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 148 | IPv6 prefixes: 224
+# IPv4 prefixes: 148 | IPv6 prefixes: 225
 /ip firewall address-list remove [/ip firewall address-list find list=DO]
 /ip firewall address-list
 :do { add address=2.152.6.0/23 list=DO} on-error={}
@@ -332,6 +332,7 @@
 :do { add address=2803:c010::/32 list=DO} on-error={}
 :do { add address=2803:c250::/32 list=DO} on-error={}
 :do { add address=2803:c260::/32 list=DO} on-error={}
+:do { add address=2803:c2b0::/32 list=DO} on-error={}
 :do { add address=2803:c3d0::/32 list=DO} on-error={}
 :do { add address=2803:c430::/32 list=DO} on-error={}
 :do { add address=2803:c750::/32 list=DO} on-error={}

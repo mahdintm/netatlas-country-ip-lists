@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ca
 # Data: https://netatlas.negincloud.com/json_lists/ca.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 6448 | IPv6 prefixes: 1154
+# IPv4 prefixes: 6449 | IPv6 prefixes: 1155
 /ip firewall address-list remove [/ip firewall address-list find list=CA]
 /ip firewall address-list
 :do { add address=2.59.21.0/24 list=CA} on-error={}
@@ -5702,6 +5702,7 @@
 :do { add address=206.188.202.0/24 list=CA} on-error={}
 :do { add address=206.190.232.0/21 list=CA} on-error={}
 :do { add address=206.191.0.0/18 list=CA} on-error={}
+:do { add address=206.191.164.0/22 list=CA} on-error={}
 :do { add address=206.197.9.0/24 list=CA} on-error={}
 :do { add address=206.197.31.0/24 list=CA} on-error={}
 :do { add address=206.197.151.0/24 list=CA} on-error={}
@@ -6566,6 +6567,7 @@
 :do { add address=2602:81d:b000::/44 list=CA} on-error={}
 :do { add address=2602:81e:1000::/44 list=CA} on-error={}
 :do { add address=2602:81f:6000::/44 list=CA} on-error={}
+:do { add address=2602:f218::/36 list=CA} on-error={}
 :do { add address=2602:f24a::/40 list=CA} on-error={}
 :do { add address=2602:f25d::/40 list=CA} on-error={}
 :do { add address=2602:f260::/36 list=CA} on-error={}
