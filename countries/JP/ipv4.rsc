@@ -1701,7 +1701,7 @@ add list="jp_ipv4" address=149.54.128.0/17
 add list="jp_ipv4" address=149.234.188.0/24
 add list="jp_ipv4" address=149.234.190.0/24
 add list="jp_ipv4" address=150.1.0.0/16
-add list="jp_ipv4" address=150.2.0.0/15
+add list="jp_ipv4" address=150.3.0.0/16
 add list="jp_ipv4" address=150.4.0.0/16
 add list="jp_ipv4" address=150.5.64.0/18
 add list="jp_ipv4" address=150.6.0.0/15

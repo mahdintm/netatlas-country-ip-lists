@@ -1705,7 +1705,7 @@
 :do { add address=149.234.188.0/24 list=JP} on-error={}
 :do { add address=149.234.190.0/24 list=JP} on-error={}
 :do { add address=150.1.0.0/16 list=JP} on-error={}
-:do { add address=150.2.0.0/15 list=JP} on-error={}
+:do { add address=150.3.0.0/16 list=JP} on-error={}
 :do { add address=150.4.0.0/16 list=JP} on-error={}
 :do { add address=150.5.64.0/18 list=JP} on-error={}
 :do { add address=150.6.0.0/15 list=JP} on-error={}

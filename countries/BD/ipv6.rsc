@@ -14,6 +14,7 @@ add list="bd_ipv6" address=2001:df0:8a0::/48
 add list="bd_ipv6" address=2001:df0:b40::/48
 add list="bd_ipv6" address=2001:df0:ba0::/48
 add list="bd_ipv6" address=2001:df0:c40::/48
+add list="bd_ipv6" address=2001:df0:da0::/48
 add list="bd_ipv6" address=2001:df0:f80::/48
 add list="bd_ipv6" address=2001:df0:1640::/48
 add list="bd_ipv6" address=2001:df0:1680::/48
@@ -1321,6 +1322,7 @@ add list="bd_ipv6" address=2402:85a0::/32
 add list="bd_ipv6" address=2402:8640::/32
 add list="bd_ipv6" address=2402:87a0::/32
 add list="bd_ipv6" address=2402:88c0::/32
+add list="bd_ipv6" address=2402:8aa0::/32
 add list="bd_ipv6" address=2402:9040::/32
 add list="bd_ipv6" address=2402:9140::/32
 add list="bd_ipv6" address=2402:9780::/32

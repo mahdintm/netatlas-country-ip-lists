@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/bd
 # Data: https://netatlas.negincloud.com/json_lists/bd.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 2190 | IPv6 prefixes: 1689
+# IPv4 prefixes: 2191 | IPv6 prefixes: 1691
 /ip firewall address-list remove [/ip firewall address-list find list=BD]
 /ip firewall address-list
 :do { add address=14.1.100.0/22 list=BD} on-error={}
@@ -1724,7 +1724,8 @@
 :do { add address=141.229.162.0/23 list=BD} on-error={}
 :do { add address=141.229.202.0/23 list=BD} on-error={}
 :do { add address=141.229.210.0/23 list=BD} on-error={}
-:do { add address=141.229.228.0/23 list=BD} on-error={}
+:do { add address=141.229.228.0/22 list=BD} on-error={}
+:do { add address=141.229.234.0/23 list=BD} on-error={}
 :do { add address=144.48.84.0/22 list=BD} on-error={}
 :do { add address=144.48.96.0/22 list=BD} on-error={}
 :do { add address=144.48.108.0/22 list=BD} on-error={}
@@ -2210,6 +2211,7 @@
 :do { add address=2001:df0:b40::/48 list=BD} on-error={}
 :do { add address=2001:df0:ba0::/48 list=BD} on-error={}
 :do { add address=2001:df0:c40::/48 list=BD} on-error={}
+:do { add address=2001:df0:da0::/48 list=BD} on-error={}
 :do { add address=2001:df0:f80::/48 list=BD} on-error={}
 :do { add address=2001:df0:1640::/48 list=BD} on-error={}
 :do { add address=2001:df0:1680::/48 list=BD} on-error={}
@@ -3517,6 +3519,7 @@
 :do { add address=2402:8640::/32 list=BD} on-error={}
 :do { add address=2402:87a0::/32 list=BD} on-error={}
 :do { add address=2402:88c0::/32 list=BD} on-error={}
+:do { add address=2402:8aa0::/32 list=BD} on-error={}
 :do { add address=2402:9040::/32 list=BD} on-error={}
 :do { add address=2402:9140::/32 list=BD} on-error={}
 :do { add address=2402:9780::/32 list=BD} on-error={}

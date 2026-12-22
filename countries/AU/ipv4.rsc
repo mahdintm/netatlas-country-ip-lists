@@ -4611,7 +4611,6 @@ add list="au_ipv4" address=203.24.93.0/24
 add list="au_ipv4" address=203.24.96.0/23
 add list="au_ipv4" address=203.24.100.0/23
 add list="au_ipv4" address=203.24.113.0/24
-add list="au_ipv4" address=203.24.117.0/24
 add list="au_ipv4" address=203.24.126.0/23
 add list="au_ipv4" address=203.24.129.0/24
 add list="au_ipv4" address=203.24.130.0/24

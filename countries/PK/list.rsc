@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/pk
 # Data: https://netatlas.negincloud.com/json_lists/pk.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 784 | IPv6 prefixes: 359
+# IPv4 prefixes: 785 | IPv6 prefixes: 360
 /ip firewall address-list remove [/ip firewall address-list find list=PK]
 /ip firewall address-list
 :do { add address=14.1.104.0/22 list=PK} on-error={}
@@ -563,6 +563,7 @@
 :do { add address=141.229.152.0/22 list=PK} on-error={}
 :do { add address=141.229.196.0/23 list=PK} on-error={}
 :do { add address=141.229.226.0/23 list=PK} on-error={}
+:do { add address=141.229.232.0/23 list=PK} on-error={}
 :do { add address=144.48.0.0/22 list=PK} on-error={}
 :do { add address=144.48.120.0/22 list=PK} on-error={}
 :do { add address=144.48.128.0/21 list=PK} on-error={}
@@ -1089,6 +1090,7 @@
 :do { add address=2402:7c20::/32 list=PK} on-error={}
 :do { add address=2402:7fe0::/32 list=PK} on-error={}
 :do { add address=2402:86a0::/32 list=PK} on-error={}
+:do { add address=2402:8a60::/32 list=PK} on-error={}
 :do { add address=2402:9640::/32 list=PK} on-error={}
 :do { add address=2402:9ec0::/32 list=PK} on-error={}
 :do { add address=2402:a2c0::/32 list=PK} on-error={}

@@ -802,6 +802,7 @@ add list="vn_ipv6" address=2402:60a0::/32
 add list="vn_ipv6" address=2402:6440::/32
 add list="vn_ipv6" address=2402:6aa0::/32
 add list="vn_ipv6" address=2402:6c60::/32
+add list="vn_ipv6" address=2402:8a20::/32
 add list="vn_ipv6" address=2402:9d80::/32
 add list="vn_ipv6" address=2402:c700::/32
 add list="vn_ipv6" address=2402:dd40::/32

@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/au
 # Data: https://netatlas.negincloud.com/json_lists/au.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 5677 | IPv6 prefixes: 1670
+# IPv4 prefixes: 5676 | IPv6 prefixes: 1670
 /ip firewall address-list remove [/ip firewall address-list find list=AU]
 /ip firewall address-list
 :do { add address=1.0.0.0/24 list=AU} on-error={}
@@ -4615,7 +4615,6 @@
 :do { add address=203.24.96.0/23 list=AU} on-error={}
 :do { add address=203.24.100.0/23 list=AU} on-error={}
 :do { add address=203.24.113.0/24 list=AU} on-error={}
-:do { add address=203.24.117.0/24 list=AU} on-error={}
 :do { add address=203.24.126.0/23 list=AU} on-error={}
 :do { add address=203.24.129.0/24 list=AU} on-error={}
 :do { add address=203.24.130.0/24 list=AU} on-error={}

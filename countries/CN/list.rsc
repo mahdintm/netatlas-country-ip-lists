@@ -7521,7 +7521,7 @@
 :do { add address=2407:fd80::/32 list=CN} on-error={}
 :do { add address=2408:4000::/22 list=CN} on-error={}
 :do { add address=2408:6000::/24 list=CN} on-error={}
-:do { add address=2408:8000::/20 list=CN} on-error={}
+:do { add address=2408:8000::/17 list=CN} on-error={}
 :do { add address=2409:1000::/20 list=CN} on-error={}
 :do { add address=2409:2000::/21 list=CN} on-error={}
 :do { add address=2409:6000::/20 list=CN} on-error={}

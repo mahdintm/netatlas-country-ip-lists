@@ -690,6 +690,7 @@ add list="ph_ipv4" address=192.169.41.0/24
 add list="ph_ipv4" address=192.188.174.0/24
 add list="ph_ipv4" address=192.189.223.0/24
 add list="ph_ipv4" address=192.197.189.0/24
+add list="ph_ipv4" address=192.206.102.0/24
 add list="ph_ipv4" address=192.227.1.0/24
 add list="ph_ipv4" address=192.227.2.0/23
 add list="ph_ipv4" address=192.227.4.0/22

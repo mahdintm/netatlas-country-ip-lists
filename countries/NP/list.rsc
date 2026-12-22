@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/np
 # Data: https://netatlas.negincloud.com/json_lists/np.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 273 | IPv6 prefixes: 169
+# IPv4 prefixes: 274 | IPv6 prefixes: 169
 /ip firewall address-list remove [/ip firewall address-list find list=NP]
 /ip firewall address-list
 :do { add address=27.34.0.0/17 list=NP} on-error={}
@@ -213,6 +213,7 @@
 :do { add address=141.229.18.0/23 list=NP} on-error={}
 :do { add address=141.229.128.0/23 list=NP} on-error={}
 :do { add address=141.229.164.0/23 list=NP} on-error={}
+:do { add address=141.229.236.0/23 list=NP} on-error={}
 :do { add address=144.79.238.0/23 list=NP} on-error={}
 :do { add address=150.107.106.0/23 list=NP} on-error={}
 :do { add address=150.107.204.0/22 list=NP} on-error={}
