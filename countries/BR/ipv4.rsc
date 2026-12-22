@@ -1213,6 +1213,7 @@ add list="br_ipv4" address=45.234.128.0/20
 add list="br_ipv4" address=45.234.144.0/21
 add list="br_ipv4" address=45.234.152.0/22
 add list="br_ipv4" address=45.234.162.0/23
+add list="br_ipv4" address=45.234.168.0/22
 add list="br_ipv4" address=45.234.176.0/22
 add list="br_ipv4" address=45.234.184.0/21
 add list="br_ipv4" address=45.234.192.0/19

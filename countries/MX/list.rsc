@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/mx
 # Data: https://netatlas.negincloud.com/json_lists/mx.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 811 | IPv6 prefixes: 219
+# IPv4 prefixes: 811 | IPv6 prefixes: 217
 /ip firewall address-list remove [/ip firewall address-list find list=MX]
 /ip firewall address-list
 :do { add address=23.137.188.0/24 list=MX} on-error={}
@@ -1030,9 +1030,7 @@
 :do { add address=2806:468::/29 list=MX} on-error={}
 :do { add address=2806:470::/28 list=MX} on-error={}
 :do { add address=2806:480::/28 list=MX} on-error={}
-:do { add address=2806:490::/32 list=MX} on-error={}
-:do { add address=2806:492::/31 list=MX} on-error={}
-:do { add address=2806:494::/30 list=MX} on-error={}
+:do { add address=2806:490::/29 list=MX} on-error={}
 :do { add address=2806:498::/31 list=MX} on-error={}
 :do { add address=2806:49d::/32 list=MX} on-error={}
 :do { add address=2806:49e::/32 list=MX} on-error={}

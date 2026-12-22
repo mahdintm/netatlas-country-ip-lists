@@ -253,6 +253,7 @@ add list="za_ipv6" address=2c0f:5f00::/32
 add list="za_ipv6" address=2c0f:5f80::/32
 add list="za_ipv6" address=2c0f:6000::/32
 add list="za_ipv6" address=2c0f:6040::/32
+add list="za_ipv6" address=2c0f:60a0::/32
 add list="za_ipv6" address=2c0f:6140::/32
 add list="za_ipv6" address=2c0f:6180::/32
 add list="za_ipv6" address=2c0f:61c0::/32

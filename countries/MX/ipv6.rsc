@@ -213,9 +213,7 @@ add list="mx_ipv6" address=2806:464::/30
 add list="mx_ipv6" address=2806:468::/29
 add list="mx_ipv6" address=2806:470::/28
 add list="mx_ipv6" address=2806:480::/28
-add list="mx_ipv6" address=2806:490::/32
-add list="mx_ipv6" address=2806:492::/31
-add list="mx_ipv6" address=2806:494::/30
+add list="mx_ipv6" address=2806:490::/29
 add list="mx_ipv6" address=2806:498::/31
 add list="mx_ipv6" address=2806:49d::/32
 add list="mx_ipv6" address=2806:49e::/32

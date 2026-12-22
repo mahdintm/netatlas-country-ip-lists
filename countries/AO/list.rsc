@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ao
 # Data: https://netatlas.negincloud.com/json_lists/ao.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 152 | IPv6 prefixes: 43
+# IPv4 prefixes: 152 | IPv6 prefixes: 44
 /ip firewall address-list remove [/ip firewall address-list find list=AO]
 /ip firewall address-list
 :do { add address=41.63.160.0/19 list=AO} on-error={}
@@ -176,6 +176,7 @@
 :do { add address=2c0f:16a0::/32 list=AO} on-error={}
 :do { add address=2c0f:1a00::/32 list=AO} on-error={}
 :do { add address=2c0f:1c80::/32 list=AO} on-error={}
+:do { add address=2c0f:20a0::/32 list=AO} on-error={}
 :do { add address=2c0f:2700::/32 list=AO} on-error={}
 :do { add address=2c0f:2b80::/32 list=AO} on-error={}
 :do { add address=2c0f:2bc0::/32 list=AO} on-error={}

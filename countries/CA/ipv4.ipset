@@ -4150,7 +4150,6 @@ add ca_ipv4 199.60.56.0/21 -exist
 add ca_ipv4 199.60.64.0/19 -exist
 add ca_ipv4 199.60.96.0/22 -exist
 add ca_ipv4 199.60.104.0/21 -exist
-add ca_ipv4 199.60.112.0/22 -exist
 add ca_ipv4 199.60.117.0/24 -exist
 add ca_ipv4 199.60.118.0/23 -exist
 add ca_ipv4 199.60.120.0/23 -exist

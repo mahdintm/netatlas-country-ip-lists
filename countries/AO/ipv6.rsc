@@ -18,6 +18,7 @@ add list="ao_ipv6" address=2c0f:11c0::/32
 add list="ao_ipv6" address=2c0f:16a0::/32
 add list="ao_ipv6" address=2c0f:1a00::/32
 add list="ao_ipv6" address=2c0f:1c80::/32
+add list="ao_ipv6" address=2c0f:20a0::/32
 add list="ao_ipv6" address=2c0f:2700::/32
 add list="ao_ipv6" address=2c0f:2b80::/32
 add list="ao_ipv6" address=2c0f:2bc0::/32

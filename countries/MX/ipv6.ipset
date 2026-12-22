@@ -212,9 +212,7 @@ add mx_ipv6 2806:464::/30 -exist
 add mx_ipv6 2806:468::/29 -exist
 add mx_ipv6 2806:470::/28 -exist
 add mx_ipv6 2806:480::/28 -exist
-add mx_ipv6 2806:490::/32 -exist
-add mx_ipv6 2806:492::/31 -exist
-add mx_ipv6 2806:494::/30 -exist
+add mx_ipv6 2806:490::/29 -exist
 add mx_ipv6 2806:498::/31 -exist
 add mx_ipv6 2806:49d::/32 -exist
 add mx_ipv6 2806:49e::/32 -exist

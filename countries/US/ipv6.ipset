@@ -1108,6 +1108,7 @@ add us_ipv6 2602:81f:d000::/44 -exist
 add us_ipv6 2602:81f:e000::/44 -exist
 add us_ipv6 2602:81f:f000::/44 -exist
 add us_ipv6 2602:f211::/40 -exist
+add us_ipv6 2602:f212::/36 -exist
 add us_ipv6 2602:f213::/40 -exist
 add us_ipv6 2602:f214::/36 -exist
 add us_ipv6 2602:f215::/40 -exist
@@ -2714,7 +2715,7 @@ add us_ipv6 2602:f9a2::/40 -exist
 add us_ipv6 2602:f9a3::/40 -exist
 add us_ipv6 2602:f9a4::/40 -exist
 add us_ipv6 2602:f9a5::/40 -exist
-add us_ipv6 2602:f9a6::/36 -exist
+add us_ipv6 2602:f9a6::/40 -exist
 add us_ipv6 2602:f9a7::/40 -exist
 add us_ipv6 2602:f9a8::/36 -exist
 add us_ipv6 2602:f9a9::/36 -exist
@@ -8409,7 +8410,6 @@ add us_ipv6 2620:5e:2000::/40 -exist
 add us_ipv6 2620:5e:6000::/48 -exist
 add us_ipv6 2620:5e:8000::/48 -exist
 add us_ipv6 2620:5e:a000::/44 -exist
-add us_ipv6 2620:5e:e000::/48 -exist
 add us_ipv6 2620:5f::/48 -exist
 add us_ipv6 2620:5f:2000::/48 -exist
 add us_ipv6 2620:5f:4000::/48 -exist

@@ -4151,7 +4151,6 @@ add list="ca_ipv4" address=199.60.56.0/21
 add list="ca_ipv4" address=199.60.64.0/19
 add list="ca_ipv4" address=199.60.96.0/22
 add list="ca_ipv4" address=199.60.104.0/21
-add list="ca_ipv4" address=199.60.112.0/22
 add list="ca_ipv4" address=199.60.117.0/24
 add list="ca_ipv4" address=199.60.118.0/23
 add list="ca_ipv4" address=199.60.120.0/23
