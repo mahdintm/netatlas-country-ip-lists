@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ee
 # Data: https://netatlas.negincloud.com/json_lists/ee.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 473 | IPv6 prefixes: 169
+# IPv4 prefixes: 478 | IPv6 prefixes: 170
 /ip firewall address-list remove [/ip firewall address-list find list=EE]
 /ip firewall address-list
 :do { add address=2.57.220.0/22 list=EE} on-error={}
@@ -145,6 +145,7 @@
 :do { add address=91.200.164.0/22 list=EE} on-error={}
 :do { add address=91.203.29.0/24 list=EE} on-error={}
 :do { add address=91.205.96.0/22 list=EE} on-error={}
+:do { add address=91.207.60.0/23 list=EE} on-error={}
 :do { add address=91.208.15.0/24 list=EE} on-error={}
 :do { add address=91.208.26.0/24 list=EE} on-error={}
 :do { add address=91.209.21.0/24 list=EE} on-error={}
@@ -154,7 +155,9 @@
 :do { add address=91.213.126.0/24 list=EE} on-error={}
 :do { add address=91.216.3.0/24 list=EE} on-error={}
 :do { add address=91.216.86.0/24 list=EE} on-error={}
+:do { add address=91.216.155.0/24 list=EE} on-error={}
 :do { add address=91.217.50.0/24 list=EE} on-error={}
+:do { add address=91.217.90.0/23 list=EE} on-error={}
 :do { add address=91.217.240.0/24 list=EE} on-error={}
 :do { add address=91.223.243.0/24 list=EE} on-error={}
 :do { add address=91.224.188.0/23 list=EE} on-error={}
@@ -228,6 +231,7 @@
 :do { add address=171.22.244.0/22 list=EE} on-error={}
 :do { add address=176.46.0.0/17 list=EE} on-error={}
 :do { add address=176.56.128.0/21 list=EE} on-error={}
+:do { add address=176.103.48.0/20 list=EE} on-error={}
 :do { add address=176.105.233.0/24 list=EE} on-error={}
 :do { add address=176.112.144.0/20 list=EE} on-error={}
 :do { add address=176.118.4.0/22 list=EE} on-error={}
@@ -385,6 +389,7 @@
 :do { add address=193.164.128.0/24 list=EE} on-error={}
 :do { add address=193.200.16.0/23 list=EE} on-error={}
 :do { add address=193.202.40.0/22 list=EE} on-error={}
+:do { add address=193.203.48.0/22 list=EE} on-error={}
 :do { add address=193.203.196.0/23 list=EE} on-error={}
 :do { add address=193.221.204.0/22 list=EE} on-error={}
 :do { add address=193.246.161.0/24 list=EE} on-error={}
@@ -644,6 +649,7 @@
 :do { add address=2a13:e5c0::/32 list=EE} on-error={}
 :do { add address=2a13:ef40::/29 list=EE} on-error={}
 :do { add address=2a13:f0c0::/29 list=EE} on-error={}
+:do { add address=2a13:f580::/29 list=EE} on-error={}
 :do { add address=2a14:280::/29 list=EE} on-error={}
 :do { add address=2a14:1180::/29 list=EE} on-error={}
 :do { add address=2a14:1580::/29 list=EE} on-error={}

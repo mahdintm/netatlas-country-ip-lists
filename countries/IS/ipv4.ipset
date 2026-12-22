@@ -10,6 +10,7 @@ add is_ipv4 37.152.64.0/21 -exist
 add is_ipv4 37.156.68.0/24 -exist
 add is_ipv4 37.205.32.0/21 -exist
 add is_ipv4 37.228.128.0/23 -exist
+add is_ipv4 45.12.120.0/22 -exist
 add is_ipv4 45.135.209.0/24 -exist
 add is_ipv4 45.151.214.0/24 -exist
 add is_ipv4 46.22.96.0/20 -exist

@@ -166,7 +166,6 @@ add ru_ipv6 2001:67c:f88::/48 -exist
 add ru_ipv6 2001:67c:f98::/48 -exist
 add ru_ipv6 2001:67c:fa0::/48 -exist
 add ru_ipv6 2001:67c:fb0::/48 -exist
-add ru_ipv6 2001:67c:fb4::/48 -exist
 add ru_ipv6 2001:67c:fcc::/48 -exist
 add ru_ipv6 2001:67c:1008::/47 -exist
 add ru_ipv6 2001:67c:107c::/48 -exist

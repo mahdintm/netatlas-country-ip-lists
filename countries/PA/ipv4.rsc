@@ -49,6 +49,7 @@ add list="pa_ipv4" address=149.174.0.0/16
 add list="pa_ipv4" address=153.53.0.0/16
 add list="pa_ipv4" address=153.54.0.0/16
 add list="pa_ipv4" address=160.20.246.0/24
+add list="pa_ipv4" address=163.154.0.0/16
 add list="pa_ipv4" address=164.163.8.0/22
 add list="pa_ipv4" address=164.163.244.0/22
 add list="pa_ipv4" address=167.150.153.0/24

@@ -165,6 +165,7 @@ add list="ee_ipv6" address=2a13:cec0::/29
 add list="ee_ipv6" address=2a13:e5c0::/32
 add list="ee_ipv6" address=2a13:ef40::/29
 add list="ee_ipv6" address=2a13:f0c0::/29
+add list="ee_ipv6" address=2a13:f580::/29
 add list="ee_ipv6" address=2a14:280::/29
 add list="ee_ipv6" address=2a14:1180::/29
 add list="ee_ipv6" address=2a14:1580::/29

@@ -3529,7 +3529,6 @@ add au_ipv4 202.45.130.0/23 -exist
 add au_ipv4 202.45.148.0/24 -exist
 add au_ipv4 202.45.150.0/23 -exist
 add au_ipv4 202.45.152.0/22 -exist
-add au_ipv4 202.46.134.0/23 -exist
 add au_ipv4 202.46.160.0/20 -exist
 add au_ipv4 202.47.0.0/21 -exist
 add au_ipv4 202.47.84.0/23 -exist

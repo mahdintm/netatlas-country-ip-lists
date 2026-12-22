@@ -126,7 +126,6 @@ add list="hu_ipv6" address=2a0c:6280::/29
 add list="hu_ipv6" address=2a0c:6800::/32
 add list="hu_ipv6" address=2a0c:8ac0::/32
 add list="hu_ipv6" address=2a0c:9640::/29
-add list="hu_ipv6" address=2a0c:b400::/29
 add list="hu_ipv6" address=2a0c:bfc0::/29
 add list="hu_ipv6" address=2a0c:e280::/32
 add list="hu_ipv6" address=2a0c:e700::/29

@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/bd
 # Data: https://netatlas.negincloud.com/json_lists/bd.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 2189 | IPv6 prefixes: 1689
+# IPv4 prefixes: 2190 | IPv6 prefixes: 1689
 /ip firewall address-list remove [/ip firewall address-list find list=BD]
 /ip firewall address-list
 :do { add address=14.1.100.0/22 list=BD} on-error={}
@@ -1724,6 +1724,7 @@
 :do { add address=141.229.162.0/23 list=BD} on-error={}
 :do { add address=141.229.202.0/23 list=BD} on-error={}
 :do { add address=141.229.210.0/23 list=BD} on-error={}
+:do { add address=141.229.228.0/23 list=BD} on-error={}
 :do { add address=144.48.84.0/22 list=BD} on-error={}
 :do { add address=144.48.96.0/22 list=BD} on-error={}
 :do { add address=144.48.108.0/22 list=BD} on-error={}

@@ -52,6 +52,7 @@ add list="in_ipv6" address=2001:df0:8c0::/48
 add list="in_ipv6" address=2001:df0:9e0::/48
 add list="in_ipv6" address=2001:df0:ac0::/48
 add list="in_ipv6" address=2001:df0:bc0::/48
+add list="in_ipv6" address=2001:df0:c60::/48
 add list="in_ipv6" address=2001:df0:d00::/47
 add list="in_ipv6" address=2001:df0:f40::/48
 add list="in_ipv6" address=2001:df0:fc0::/48

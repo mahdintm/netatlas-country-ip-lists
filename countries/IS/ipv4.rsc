@@ -11,6 +11,7 @@ add list="is_ipv4" address=37.152.64.0/21
 add list="is_ipv4" address=37.156.68.0/24
 add list="is_ipv4" address=37.205.32.0/21
 add list="is_ipv4" address=37.228.128.0/23
+add list="is_ipv4" address=45.12.120.0/22
 add list="is_ipv4" address=45.135.209.0/24
 add list="is_ipv4" address=45.151.214.0/24
 add list="is_ipv4" address=46.22.96.0/20

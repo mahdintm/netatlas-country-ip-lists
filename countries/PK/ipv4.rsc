@@ -558,6 +558,7 @@ add list="pk_ipv4" address=141.229.50.0/23
 add list="pk_ipv4" address=141.229.108.0/23
 add list="pk_ipv4" address=141.229.152.0/22
 add list="pk_ipv4" address=141.229.196.0/23
+add list="pk_ipv4" address=141.229.226.0/23
 add list="pk_ipv4" address=144.48.0.0/22
 add list="pk_ipv4" address=144.48.120.0/22
 add list="pk_ipv4" address=144.48.128.0/21

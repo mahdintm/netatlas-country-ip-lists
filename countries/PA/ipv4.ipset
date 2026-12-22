@@ -48,6 +48,7 @@ add pa_ipv4 149.174.0.0/16 -exist
 add pa_ipv4 153.53.0.0/16 -exist
 add pa_ipv4 153.54.0.0/16 -exist
 add pa_ipv4 160.20.246.0/24 -exist
+add pa_ipv4 163.154.0.0/16 -exist
 add pa_ipv4 164.163.8.0/22 -exist
 add pa_ipv4 164.163.244.0/22 -exist
 add pa_ipv4 167.150.153.0/24 -exist

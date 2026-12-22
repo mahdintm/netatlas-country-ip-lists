@@ -142,4 +142,5 @@ add list="kr_ipv6" address=2407:c700::/32
 add list="kr_ipv6" address=2407:d100::/32
 add list="kr_ipv6" address=2602:f5d1::/40
 add list="kr_ipv6" address=2602:f71f::/36
+add list="kr_ipv6" address=2607:eb40::/32
 add list="kr_ipv6" address=2a0f:3ec0::/29

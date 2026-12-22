@@ -550,7 +550,6 @@ add tw_ipv4 163.61.60.0/23 -exist
 add tw_ipv4 163.61.124.0/23 -exist
 add tw_ipv4 163.61.184.0/23 -exist
 add tw_ipv4 163.128.76.0/23 -exist
-add tw_ipv4 163.128.120.0/23 -exist
 add tw_ipv4 163.128.172.0/23 -exist
 add tw_ipv4 163.128.192.0/23 -exist
 add tw_ipv4 163.223.248.0/23 -exist

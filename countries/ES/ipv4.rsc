@@ -598,8 +598,10 @@ add list="es_ipv4" address=80.224.144.0/22
 add list="es_ipv4" address=80.224.148.0/23
 add list="es_ipv4" address=80.224.151.0/24
 add list="es_ipv4" address=80.224.152.0/22
-add list="es_ipv4" address=80.224.158.0/23
-add list="es_ipv4" address=80.224.160.0/20
+add list="es_ipv4" address=80.224.160.0/21
+add list="es_ipv4" address=80.224.168.0/23
+add list="es_ipv4" address=80.224.170.0/24
+add list="es_ipv4" address=80.224.172.0/22
 add list="es_ipv4" address=80.224.176.0/23
 add list="es_ipv4" address=80.224.184.0/22
 add list="es_ipv4" address=80.224.189.0/24

@@ -50,6 +50,7 @@ add list="az_ipv4" address=89.40.30.0/24
 add list="az_ipv4" address=89.41.0.0/21
 add list="az_ipv4" address=89.124.248.0/23
 add list="az_ipv4" address=89.147.192.0/18
+add list="az_ipv4" address=89.213.132.0/23
 add list="az_ipv4" address=89.219.36.0/22
 add list="az_ipv4" address=89.219.40.0/21
 add list="az_ipv4" address=89.219.48.0/20

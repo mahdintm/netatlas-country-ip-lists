@@ -7,6 +7,7 @@ add list="pk_ipv6" address=2001:df0:84::/48
 add list="pk_ipv6" address=2001:df0:279::/48
 add list="pk_ipv6" address=2001:df0:2cb::/48
 add list="pk_ipv6" address=2001:df0:a20::/48
+add list="pk_ipv6" address=2001:df0:ca0::/48
 add list="pk_ipv6" address=2001:df0:16c0::/48
 add list="pk_ipv6" address=2001:df0:2c80::/48
 add list="pk_ipv6" address=2001:df0:2d40::/48

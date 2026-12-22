@@ -90,7 +90,6 @@ add list="ch_ipv4" address=45.11.128.0/22
 add list="ch_ipv4" address=45.11.220.0/22
 add list="ch_ipv4" address=45.11.248.0/22
 add list="ch_ipv4" address=45.12.68.0/22
-add list="ch_ipv4" address=45.12.120.0/22
 add list="ch_ipv4" address=45.12.252.0/24
 add list="ch_ipv4" address=45.13.204.0/22
 add list="ch_ipv4" address=45.14.60.0/22

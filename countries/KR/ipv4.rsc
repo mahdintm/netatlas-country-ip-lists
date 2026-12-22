@@ -19,6 +19,7 @@ add list="kr_ipv4" address=14.138.0.0/16
 add list="kr_ipv4" address=14.192.80.0/20
 add list="kr_ipv4" address=14.206.0.0/16
 add list="kr_ipv4" address=23.133.68.0/24
+add list="kr_ipv4" address=23.140.36.0/24
 add list="kr_ipv4" address=23.142.12.0/24
 add list="kr_ipv4" address=27.0.236.0/22
 add list="kr_ipv4" address=27.1.0.0/16
@@ -762,6 +763,7 @@ add list="kr_ipv4" address=168.154.0.0/16
 add list="kr_ipv4" address=168.188.0.0/16
 add list="kr_ipv4" address=168.219.0.0/16
 add list="kr_ipv4" address=168.248.0.0/15
+add list="kr_ipv4" address=169.128.224.0/22
 add list="kr_ipv4" address=169.140.0.0/16
 add list="kr_ipv4" address=169.208.0.0/12
 add list="kr_ipv4" address=175.28.32.0/20

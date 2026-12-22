@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/no
 # Data: https://netatlas.negincloud.com/json_lists/no.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1270 | IPv6 prefixes: 460
+# IPv4 prefixes: 1271 | IPv6 prefixes: 460
 /ip firewall address-list remove [/ip firewall address-list find list=NO]
 /ip firewall address-list
 :do { add address=2.58.24.0/22 list=NO} on-error={}
@@ -73,6 +73,7 @@
 :do { add address=45.140.0.0/22 list=NO} on-error={}
 :do { add address=45.141.218.0/24 list=NO} on-error={}
 :do { add address=45.144.76.0/22 list=NO} on-error={}
+:do { add address=45.146.72.0/24 list=NO} on-error={}
 :do { add address=45.152.48.0/22 list=NO} on-error={}
 :do { add address=45.153.104.0/22 list=NO} on-error={}
 :do { add address=45.154.52.0/22 list=NO} on-error={}

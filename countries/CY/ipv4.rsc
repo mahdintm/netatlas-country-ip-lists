@@ -475,6 +475,7 @@ add list="cy_ipv4" address=195.225.112.0/22
 add list="cy_ipv4" address=195.226.82.0/23
 add list="cy_ipv4" address=195.226.84.0/22
 add list="cy_ipv4" address=195.226.88.0/21
+add list="cy_ipv4" address=202.46.134.0/23
 add list="cy_ipv4" address=202.50.102.0/24
 add list="cy_ipv4" address=203.13.32.0/24
 add list="cy_ipv4" address=203.17.126.0/24

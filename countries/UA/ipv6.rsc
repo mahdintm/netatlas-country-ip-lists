@@ -246,7 +246,6 @@ add list="ua_ipv6" address=2a01:750::/32
 add list="ua_ipv6" address=2a01:758::/32
 add list="ua_ipv6" address=2a01:7c0::/32
 add list="ua_ipv6" address=2a01:44e0::/32
-add list="ua_ipv6" address=2a01:47e0::/32
 add list="ua_ipv6" address=2a01:4a60::/32
 add list="ua_ipv6" address=2a01:5800::/32
 add list="ua_ipv6" address=2a01:5c40::/32
@@ -601,7 +600,6 @@ add list="ua_ipv6" address=2a13:e4c0::/29
 add list="ua_ipv6" address=2a13:e500::/29
 add list="ua_ipv6" address=2a13:e780::/29
 add list="ua_ipv6" address=2a13:e8c0::/29
-add list="ua_ipv6" address=2a13:f580::/29
 add list="ua_ipv6" address=2a13:f680::/29
 add list="ua_ipv6" address=2a13:fb40::/29
 add list="ua_ipv6" address=2a13:fe80::/29

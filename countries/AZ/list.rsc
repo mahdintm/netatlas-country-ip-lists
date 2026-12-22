@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/az
 # Data: https://netatlas.negincloud.com/json_lists/az.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 187 | IPv6 prefixes: 75
+# IPv4 prefixes: 188 | IPv6 prefixes: 75
 /ip firewall address-list remove [/ip firewall address-list find list=AZ]
 /ip firewall address-list
 :do { add address=5.10.240.0/20 list=AZ} on-error={}
@@ -54,6 +54,7 @@
 :do { add address=89.41.0.0/21 list=AZ} on-error={}
 :do { add address=89.124.248.0/23 list=AZ} on-error={}
 :do { add address=89.147.192.0/18 list=AZ} on-error={}
+:do { add address=89.213.132.0/23 list=AZ} on-error={}
 :do { add address=89.219.36.0/22 list=AZ} on-error={}
 :do { add address=89.219.40.0/21 list=AZ} on-error={}
 :do { add address=89.219.48.0/20 list=AZ} on-error={}

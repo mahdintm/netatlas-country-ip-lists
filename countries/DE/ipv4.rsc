@@ -8650,7 +8650,6 @@ add list="de_ipv4" address=217.145.96.0/20
 add list="de_ipv4" address=217.146.128.0/19
 add list="de_ipv4" address=217.147.48.0/20
 add list="de_ipv4" address=217.147.64.0/20
-add list="de_ipv4" address=217.147.96.0/20
 add list="de_ipv4" address=217.147.176.0/21
 add list="de_ipv4" address=217.148.128.0/22
 add list="de_ipv4" address=217.148.224.0/20
@@ -8658,7 +8657,6 @@ add list="de_ipv4" address=217.150.144.0/20
 add list="de_ipv4" address=217.151.80.0/20
 add list="de_ipv4" address=217.151.144.0/20
 add list="de_ipv4" address=217.151.208.0/20
-add list="de_ipv4" address=217.151.240.0/20
 add list="de_ipv4" address=217.154.0.0/21
 add list="de_ipv4" address=217.154.8.0/22
 add list="de_ipv4" address=217.154.13.0/24

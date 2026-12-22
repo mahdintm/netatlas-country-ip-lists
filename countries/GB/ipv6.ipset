@@ -107,6 +107,7 @@ add gb_ipv6 2001:678:139c::/48 -exist
 add gb_ipv6 2001:678:13a8::/48 -exist
 add gb_ipv6 2001:678:13b8::/48 -exist
 add gb_ipv6 2001:678:13d8::/48 -exist
+add gb_ipv6 2001:678:1490::/48 -exist
 add gb_ipv6 2001:67c:30::/48 -exist
 add gb_ipv6 2001:67c:80::/48 -exist
 add gb_ipv6 2001:67c:90::/48 -exist
@@ -1363,7 +1364,6 @@ add gb_ipv6 2a09:d340::/29 -exist
 add gb_ipv6 2a09:d3c0::/29 -exist
 add gb_ipv6 2a09:d5c0::/29 -exist
 add gb_ipv6 2a09:d800::/29 -exist
-add gb_ipv6 2a09:dcc0::/29 -exist
 add gb_ipv6 2a09:de40::/32 -exist
 add gb_ipv6 2a09:e4c0::/32 -exist
 add gb_ipv6 2a09:e9c0::/29 -exist
@@ -1919,7 +1919,6 @@ add gb_ipv6 2a13:2e00::/29 -exist
 add gb_ipv6 2a13:3800::/29 -exist
 add gb_ipv6 2a13:3840::/32 -exist
 add gb_ipv6 2a13:38c0::/29 -exist
-add gb_ipv6 2a13:4240::/29 -exist
 add gb_ipv6 2a13:4380::/29 -exist
 add gb_ipv6 2a13:4c00::/29 -exist
 add gb_ipv6 2a13:4ec0::/29 -exist

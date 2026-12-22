@@ -7203,7 +7203,6 @@ add list="us_ipv6" address=2607:e9c0::/32
 add list="us_ipv6" address=2607:ea00::/32
 add list="us_ipv6" address=2607:ea40::/32
 add list="us_ipv6" address=2607:eac0::/32
-add list="us_ipv6" address=2607:eb40::/32
 add list="us_ipv6" address=2607:ebc0::/32
 add list="us_ipv6" address=2607:ec00::/32
 add list="us_ipv6" address=2607:ec40::/32
@@ -10434,6 +10433,7 @@ add list="us_ipv6" address=2a05:eac0::/29
 add list="us_ipv6" address=2a05:f480::/29
 add list="us_ipv6" address=2a06:1280::/29
 add list="us_ipv6" address=2a06:1400::/29
+add list="us_ipv6" address=2a06:18c0::/29
 add list="us_ipv6" address=2a06:2dc0::/29
 add list="us_ipv6" address=2a06:4100::/29
 add list="us_ipv6" address=2a06:80c0::/29

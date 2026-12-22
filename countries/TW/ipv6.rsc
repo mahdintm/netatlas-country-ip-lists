@@ -167,7 +167,6 @@ add list="tw_ipv6" address=2402:4920::/32
 add list="tw_ipv6" address=2402:4d20::/32
 add list="tw_ipv6" address=2402:4de0::/32
 add list="tw_ipv6" address=2402:4f20::/32
-add list="tw_ipv6" address=2402:55a0::/32
 add list="tw_ipv6" address=2402:5ca0::/32
 add list="tw_ipv6" address=2402:5da0::/32
 add list="tw_ipv6" address=2402:6420::/32

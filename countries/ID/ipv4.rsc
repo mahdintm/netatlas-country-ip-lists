@@ -4416,6 +4416,8 @@ add list="id_ipv4" address=192.188.128.0/24
 add list="id_ipv4" address=192.188.175.0/24
 add list="id_ipv4" address=192.189.94.0/24
 add list="id_ipv4" address=192.189.233.0/24
+add list="id_ipv4" address=192.195.2.0/24
+add list="id_ipv4" address=192.195.186.0/24
 add list="id_ipv4" address=192.203.38.0/23
 add list="id_ipv4" address=192.203.193.0/24
 add list="id_ipv4" address=192.203.208.0/23

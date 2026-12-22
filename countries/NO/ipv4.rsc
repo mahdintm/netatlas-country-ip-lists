@@ -69,6 +69,7 @@ add list="no_ipv4" address=45.138.236.0/22
 add list="no_ipv4" address=45.140.0.0/22
 add list="no_ipv4" address=45.141.218.0/24
 add list="no_ipv4" address=45.144.76.0/22
+add list="no_ipv4" address=45.146.72.0/24
 add list="no_ipv4" address=45.152.48.0/22
 add list="no_ipv4" address=45.153.104.0/22
 add list="no_ipv4" address=45.154.52.0/22

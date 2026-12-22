@@ -3530,7 +3530,6 @@ add list="au_ipv4" address=202.45.130.0/23
 add list="au_ipv4" address=202.45.148.0/24
 add list="au_ipv4" address=202.45.150.0/23
 add list="au_ipv4" address=202.45.152.0/22
-add list="au_ipv4" address=202.46.134.0/23
 add list="au_ipv4" address=202.46.160.0/20
 add list="au_ipv4" address=202.47.0.0/21
 add list="au_ipv4" address=202.47.84.0/23

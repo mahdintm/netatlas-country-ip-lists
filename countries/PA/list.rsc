@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/pa
 # Data: https://netatlas.negincloud.com/json_lists/pa.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 159 | IPv6 prefixes: 83
+# IPv4 prefixes: 160 | IPv6 prefixes: 83
 /ip firewall address-list remove [/ip firewall address-list find list=PA]
 /ip firewall address-list
 :do { add address=2.152.252.0/22 list=PA} on-error={}
@@ -53,6 +53,7 @@
 :do { add address=153.53.0.0/16 list=PA} on-error={}
 :do { add address=153.54.0.0/16 list=PA} on-error={}
 :do { add address=160.20.246.0/24 list=PA} on-error={}
+:do { add address=163.154.0.0/16 list=PA} on-error={}
 :do { add address=164.163.8.0/22 list=PA} on-error={}
 :do { add address=164.163.244.0/22 list=PA} on-error={}
 :do { add address=167.150.153.0/24 list=PA} on-error={}

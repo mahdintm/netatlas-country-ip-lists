@@ -419,6 +419,7 @@ add list="pl_ipv4" address=80.87.32.0/20
 add list="pl_ipv4" address=80.92.224.0/20
 add list="pl_ipv4" address=80.94.16.0/20
 add list="pl_ipv4" address=80.209.248.0/22
+add list="pl_ipv4" address=80.224.171.0/24
 add list="pl_ipv4" address=80.238.64.0/18
 add list="pl_ipv4" address=80.241.128.0/21
 add list="pl_ipv4" address=80.244.128.0/19
@@ -1717,6 +1718,7 @@ add list="pl_ipv4" address=158.255.88.0/21
 add list="pl_ipv4" address=159.205.0.0/16
 add list="pl_ipv4" address=159.253.240.0/21
 add list="pl_ipv4" address=159.255.176.0/20
+add list="pl_ipv4" address=160.5.240.0/21
 add list="pl_ipv4" address=162.27.160.0/23
 add list="pl_ipv4" address=162.27.162.0/24
 add list="pl_ipv4" address=164.37.192.0/18

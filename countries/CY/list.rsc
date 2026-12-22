@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/cy
 # Data: https://netatlas.negincloud.com/json_lists/cy.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 516 | IPv6 prefixes: 387
+# IPv4 prefixes: 517 | IPv6 prefixes: 387
 /ip firewall address-list remove [/ip firewall address-list find list=CY]
 /ip firewall address-list
 :do { add address=2.56.116.0/22 list=CY} on-error={}
@@ -479,6 +479,7 @@
 :do { add address=195.226.82.0/23 list=CY} on-error={}
 :do { add address=195.226.84.0/22 list=CY} on-error={}
 :do { add address=195.226.88.0/21 list=CY} on-error={}
+:do { add address=202.46.134.0/23 list=CY} on-error={}
 :do { add address=202.50.102.0/24 list=CY} on-error={}
 :do { add address=203.13.32.0/24 list=CY} on-error={}
 :do { add address=203.17.126.0/24 list=CY} on-error={}

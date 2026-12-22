@@ -247,6 +247,7 @@ add list="at_ipv4" address=80.93.32.0/20
 add list="at_ipv4" address=80.108.0.0/15
 add list="at_ipv4" address=80.110.0.0/16
 add list="at_ipv4" address=80.120.0.0/14
+add list="at_ipv4" address=80.224.158.0/23
 add list="at_ipv4" address=80.224.255.0/24
 add list="at_ipv4" address=80.240.224.0/20
 add list="at_ipv4" address=80.241.16.0/20

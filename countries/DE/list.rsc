@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/de
 # Data: https://netatlas.negincloud.com/json_lists/de.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 8762 | IPv6 prefixes: 3122
+# IPv4 prefixes: 8760 | IPv6 prefixes: 3122
 /ip firewall address-list remove [/ip firewall address-list find list=DE]
 /ip firewall address-list
 :do { add address=2.28.0.0/14 list=DE} on-error={}
@@ -8654,7 +8654,6 @@
 :do { add address=217.146.128.0/19 list=DE} on-error={}
 :do { add address=217.147.48.0/20 list=DE} on-error={}
 :do { add address=217.147.64.0/20 list=DE} on-error={}
-:do { add address=217.147.96.0/20 list=DE} on-error={}
 :do { add address=217.147.176.0/21 list=DE} on-error={}
 :do { add address=217.148.128.0/22 list=DE} on-error={}
 :do { add address=217.148.224.0/20 list=DE} on-error={}
@@ -8662,7 +8661,6 @@
 :do { add address=217.151.80.0/20 list=DE} on-error={}
 :do { add address=217.151.144.0/20 list=DE} on-error={}
 :do { add address=217.151.208.0/20 list=DE} on-error={}
-:do { add address=217.151.240.0/20 list=DE} on-error={}
 :do { add address=217.154.0.0/21 list=DE} on-error={}
 :do { add address=217.154.8.0/22 list=DE} on-error={}
 :do { add address=217.154.13.0/24 list=DE} on-error={}

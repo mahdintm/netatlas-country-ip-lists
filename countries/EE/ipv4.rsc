@@ -141,6 +141,7 @@ add list="ee_ipv4" address=91.199.160.0/24
 add list="ee_ipv4" address=91.200.164.0/22
 add list="ee_ipv4" address=91.203.29.0/24
 add list="ee_ipv4" address=91.205.96.0/22
+add list="ee_ipv4" address=91.207.60.0/23
 add list="ee_ipv4" address=91.208.15.0/24
 add list="ee_ipv4" address=91.208.26.0/24
 add list="ee_ipv4" address=91.209.21.0/24
@@ -150,7 +151,9 @@ add list="ee_ipv4" address=91.213.43.0/24
 add list="ee_ipv4" address=91.213.126.0/24
 add list="ee_ipv4" address=91.216.3.0/24
 add list="ee_ipv4" address=91.216.86.0/24
+add list="ee_ipv4" address=91.216.155.0/24
 add list="ee_ipv4" address=91.217.50.0/24
+add list="ee_ipv4" address=91.217.90.0/23
 add list="ee_ipv4" address=91.217.240.0/24
 add list="ee_ipv4" address=91.223.243.0/24
 add list="ee_ipv4" address=91.224.188.0/23
@@ -224,6 +227,7 @@ add list="ee_ipv4" address=170.82.224.0/22
 add list="ee_ipv4" address=171.22.244.0/22
 add list="ee_ipv4" address=176.46.0.0/17
 add list="ee_ipv4" address=176.56.128.0/21
+add list="ee_ipv4" address=176.103.48.0/20
 add list="ee_ipv4" address=176.105.233.0/24
 add list="ee_ipv4" address=176.112.144.0/20
 add list="ee_ipv4" address=176.118.4.0/22
@@ -381,6 +385,7 @@ add list="ee_ipv4" address=193.164.12.0/24
 add list="ee_ipv4" address=193.164.128.0/24
 add list="ee_ipv4" address=193.200.16.0/23
 add list="ee_ipv4" address=193.202.40.0/22
+add list="ee_ipv4" address=193.203.48.0/22
 add list="ee_ipv4" address=193.203.196.0/23
 add list="ee_ipv4" address=193.221.204.0/22
 add list="ee_ipv4" address=193.246.161.0/24

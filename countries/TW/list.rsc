@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/tw
 # Data: https://netatlas.negincloud.com/json_lists/tw.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 739 | IPv6 prefixes: 321
+# IPv4 prefixes: 738 | IPv6 prefixes: 320
 /ip firewall address-list remove [/ip firewall address-list find list=TW]
 /ip firewall address-list
 :do { add address=1.34.0.0/15 list=TW} on-error={}
@@ -555,7 +555,6 @@
 :do { add address=163.61.124.0/23 list=TW} on-error={}
 :do { add address=163.61.184.0/23 list=TW} on-error={}
 :do { add address=163.128.76.0/23 list=TW} on-error={}
-:do { add address=163.128.120.0/23 list=TW} on-error={}
 :do { add address=163.128.172.0/23 list=TW} on-error={}
 :do { add address=163.128.192.0/23 list=TW} on-error={}
 :do { add address=163.223.248.0/23 list=TW} on-error={}
@@ -912,7 +911,6 @@
 :do { add address=2402:4d20::/32 list=TW} on-error={}
 :do { add address=2402:4de0::/32 list=TW} on-error={}
 :do { add address=2402:4f20::/32 list=TW} on-error={}
-:do { add address=2402:55a0::/32 list=TW} on-error={}
 :do { add address=2402:5ca0::/32 list=TW} on-error={}
 :do { add address=2402:5da0::/32 list=TW} on-error={}
 :do { add address=2402:6420::/32 list=TW} on-error={}

@@ -267,7 +267,6 @@ add list="se_ipv4" address=80.72.0.0/20
 add list="se_ipv4" address=80.73.48.0/20
 add list="se_ipv4" address=80.73.176.0/20
 add list="se_ipv4" address=80.76.144.0/20
-add list="se_ipv4" address=80.77.96.0/20
 add list="se_ipv4" address=80.78.208.0/20
 add list="se_ipv4" address=80.79.160.0/20
 add list="se_ipv4" address=80.80.64.0/20

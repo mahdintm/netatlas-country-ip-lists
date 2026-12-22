@@ -580,6 +580,7 @@ add list="ch_ipv6" address=2a07:c180::/29
 add list="ch_ipv6" address=2a07:c2c0::/29
 add list="ch_ipv6" address=2a07:dfc0::/29
 add list="ch_ipv6" address=2a07:e100::/32
+add list="ch_ipv6" address=2a07:e640::/29
 add list="ch_ipv6" address=2a09:4c0::/29
 add list="ch_ipv6" address=2a09:900::/29
 add list="ch_ipv6" address=2a09:f00::/29

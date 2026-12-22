@@ -167,7 +167,6 @@ add list="ru_ipv6" address=2001:67c:f88::/48
 add list="ru_ipv6" address=2001:67c:f98::/48
 add list="ru_ipv6" address=2001:67c:fa0::/48
 add list="ru_ipv6" address=2001:67c:fb0::/48
-add list="ru_ipv6" address=2001:67c:fb4::/48
 add list="ru_ipv6" address=2001:67c:fcc::/48
 add list="ru_ipv6" address=2001:67c:1008::/47
 add list="ru_ipv6" address=2001:67c:107c::/48

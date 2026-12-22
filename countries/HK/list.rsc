@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/hk
 # Data: https://netatlas.negincloud.com/json_lists/hk.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3081 | IPv6 prefixes: 931
+# IPv4 prefixes: 3082 | IPv6 prefixes: 931
 /ip firewall address-list remove [/ip firewall address-list find list=HK]
 /ip firewall address-list
 :do { add address=1.36.0.0/16 list=HK} on-error={}
@@ -2911,6 +2911,7 @@
 :do { add address=204.79.169.0/24 list=HK} on-error={}
 :do { add address=204.110.8.0/21 list=HK} on-error={}
 :do { add address=204.152.224.0/21 list=HK} on-error={}
+:do { add address=204.229.0.0/19 list=HK} on-error={}
 :do { add address=205.177.0.0/16 list=HK} on-error={}
 :do { add address=205.252.0.0/16 list=HK} on-error={}
 :do { add address=206.44.192.0/19 list=HK} on-error={}
