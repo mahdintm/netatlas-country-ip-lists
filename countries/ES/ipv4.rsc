@@ -602,7 +602,7 @@ add list="es_ipv4" address=80.224.160.0/21
 add list="es_ipv4" address=80.224.168.0/23
 add list="es_ipv4" address=80.224.170.0/24
 add list="es_ipv4" address=80.224.172.0/22
-add list="es_ipv4" address=80.224.176.0/23
+add list="es_ipv4" address=80.224.177.0/24
 add list="es_ipv4" address=80.224.184.0/22
 add list="es_ipv4" address=80.224.189.0/24
 add list="es_ipv4" address=80.224.191.0/24
@@ -733,7 +733,7 @@ add list="es_ipv4" address=85.155.7.0/24
 add list="es_ipv4" address=85.155.9.0/24
 add list="es_ipv4" address=85.155.10.0/23
 add list="es_ipv4" address=85.155.12.0/23
-add list="es_ipv4" address=85.155.216.0/21
+add list="es_ipv4" address=85.155.216.0/22
 add list="es_ipv4" address=85.155.252.0/22
 add list="es_ipv4" address=85.158.168.0/21
 add list="es_ipv4" address=85.184.224.0/22

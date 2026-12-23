@@ -118,6 +118,7 @@ add pt_ipv4 128.65.224.0/19 -exist
 add pt_ipv4 130.185.80.0/21 -exist
 add pt_ipv4 139.83.0.0/16 -exist
 add pt_ipv4 144.64.0.0/16 -exist
+add pt_ipv4 145.11.152.0/22 -exist
 add pt_ipv4 146.19.95.0/24 -exist
 add pt_ipv4 146.19.249.0/24 -exist
 add pt_ipv4 146.193.0.0/16 -exist

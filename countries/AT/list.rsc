@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/at
 # Data: https://netatlas.negincloud.com/json_lists/at.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1920 | IPv6 prefixes: 602
+# IPv4 prefixes: 1920 | IPv6 prefixes: 603
 /ip firewall address-list remove [/ip firewall address-list find list=AT]
 /ip firewall address-list
 :do { add address=2.56.160.0/22 list=AT} on-error={}
@@ -1967,6 +1967,8 @@
 :do { add address=2001:678:133c::/48 list=AT} on-error={}
 :do { add address=2001:678:1404::/48 list=AT} on-error={}
 :do { add address=2001:678:1438::/48 list=AT} on-error={}
+:do { add address=2001:678:1494::/48 list=AT} on-error={}
+:do { add address=2001:678:1498::/48 list=AT} on-error={}
 :do { add address=2001:67c:4c::/48 list=AT} on-error={}
 :do { add address=2001:67c:98::/48 list=AT} on-error={}
 :do { add address=2001:67c:ac::/48 list=AT} on-error={}
@@ -2136,7 +2138,6 @@
 :do { add address=2a00:11c0::/32 list=AT} on-error={}
 :do { add address=2a00:11d0::/32 list=AT} on-error={}
 :do { add address=2a00:12e0::/32 list=AT} on-error={}
-:do { add address=2a00:1498::/32 list=AT} on-error={}
 :do { add address=2a00:1510::/32 list=AT} on-error={}
 :do { add address=2a00:15c0::/29 list=AT} on-error={}
 :do { add address=2a00:1610::/28 list=AT} on-error={}

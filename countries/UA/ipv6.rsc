@@ -621,6 +621,7 @@ add list="ua_ipv6" address=2a14:6300::/29
 add list="ua_ipv6" address=2a14:7280::/29
 add list="ua_ipv6" address=2a14:7e00::/29
 add list="ua_ipv6" address=2a14:9780::/29
+add list="ua_ipv6" address=2a14:9e00::/29
 add list="ua_ipv6" address=2a14:aa00::/32
 add list="ua_ipv6" address=2a14:b080::/29
 add list="ua_ipv6" address=2a14:fe00::/29

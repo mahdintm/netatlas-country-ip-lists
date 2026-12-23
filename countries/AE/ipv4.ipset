@@ -588,6 +588,7 @@ add ae_ipv4 103.141.68.0/23 -exist
 add ae_ipv4 103.145.20.0/23 -exist
 add ae_ipv4 103.152.182.0/23 -exist
 add ae_ipv4 103.164.96.0/24 -exist
+add ae_ipv4 103.168.154.0/23 -exist
 add ae_ipv4 103.224.22.0/23 -exist
 add ae_ipv4 103.245.228.0/22 -exist
 add ae_ipv4 103.249.132.0/22 -exist
@@ -689,6 +690,7 @@ add ae_ipv4 163.123.195.0/24 -exist
 add ae_ipv4 164.37.44.0/23 -exist
 add ae_ipv4 167.17.32.0/19 -exist
 add ae_ipv4 167.17.176.0/20 -exist
+add ae_ipv4 167.67.0.0/16 -exist
 add ae_ipv4 167.150.18.0/23 -exist
 add ae_ipv4 167.160.20.0/24 -exist
 add ae_ipv4 168.222.180.0/22 -exist

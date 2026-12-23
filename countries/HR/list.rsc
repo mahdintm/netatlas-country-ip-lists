@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/hr
 # Data: https://netatlas.negincloud.com/json_lists/hr.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 271 | IPv6 prefixes: 76
+# IPv4 prefixes: 271 | IPv6 prefixes: 75
 /ip firewall address-list remove [/ip firewall address-list find list=HR]
 /ip firewall address-list
 :do { add address=5.39.128.0/19 list=HR} on-error={}
@@ -296,7 +296,6 @@
 :do { add address=2a00:dd8::/32 list=HR} on-error={}
 :do { add address=2a00:1bb8::/32 list=HR} on-error={}
 :do { add address=2a00:7880::/32 list=HR} on-error={}
-:do { add address=2a00:f5a0::/29 list=HR} on-error={}
 :do { add address=2a01:7c40::/32 list=HR} on-error={}
 :do { add address=2a01:a760::/32 list=HR} on-error={}
 :do { add address=2a01:fa00::/29 list=HR} on-error={}

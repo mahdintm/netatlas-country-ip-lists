@@ -39,4 +39,5 @@ add list="ba_ipv6" address=2a0e:5400::/29
 add list="ba_ipv6" address=2a0e:6580::/32
 add list="ba_ipv6" address=2a0e:8ac0::/29
 add list="ba_ipv6" address=2a12:1d80::/29
+add list="ba_ipv6" address=2a14:a100::/29
 add list="ba_ipv6" address=2a14:ce80::/29

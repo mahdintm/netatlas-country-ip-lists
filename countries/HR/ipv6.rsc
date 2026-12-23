@@ -19,7 +19,6 @@ add list="hr_ipv6" address=2a00:c30::/29
 add list="hr_ipv6" address=2a00:dd8::/32
 add list="hr_ipv6" address=2a00:1bb8::/32
 add list="hr_ipv6" address=2a00:7880::/32
-add list="hr_ipv6" address=2a00:f5a0::/29
 add list="hr_ipv6" address=2a01:7c40::/32
 add list="hr_ipv6" address=2a01:a760::/32
 add list="hr_ipv6" address=2a01:fa00::/29

@@ -119,6 +119,7 @@ add list="pt_ipv4" address=128.65.224.0/19
 add list="pt_ipv4" address=130.185.80.0/21
 add list="pt_ipv4" address=139.83.0.0/16
 add list="pt_ipv4" address=144.64.0.0/16
+add list="pt_ipv4" address=145.11.152.0/22
 add list="pt_ipv4" address=146.19.95.0/24
 add list="pt_ipv4" address=146.19.249.0/24
 add list="pt_ipv4" address=146.193.0.0/16

@@ -888,7 +888,7 @@ add list="lt_ipv4" address=195.244.12.0/23
 add list="lt_ipv4" address=198.160.152.0/24
 add list="lt_ipv4" address=199.104.32.0/20
 add list="lt_ipv4" address=199.104.48.0/24
-add list="lt_ipv4" address=199.104.50.0/23
+add list="lt_ipv4" address=199.104.51.0/24
 add list="lt_ipv4" address=199.104.52.0/22
 add list="lt_ipv4" address=199.104.56.0/21
 add list="lt_ipv4" address=200.97.160.0/19

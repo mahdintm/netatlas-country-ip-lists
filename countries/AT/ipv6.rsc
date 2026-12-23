@@ -41,6 +41,8 @@ add list="at_ipv6" address=2001:678:1248::/48
 add list="at_ipv6" address=2001:678:133c::/48
 add list="at_ipv6" address=2001:678:1404::/48
 add list="at_ipv6" address=2001:678:1438::/48
+add list="at_ipv6" address=2001:678:1494::/48
+add list="at_ipv6" address=2001:678:1498::/48
 add list="at_ipv6" address=2001:67c:4c::/48
 add list="at_ipv6" address=2001:67c:98::/48
 add list="at_ipv6" address=2001:67c:ac::/48
@@ -210,7 +212,6 @@ add list="at_ipv6" address=2a00:eb0::/32
 add list="at_ipv6" address=2a00:11c0::/32
 add list="at_ipv6" address=2a00:11d0::/32
 add list="at_ipv6" address=2a00:12e0::/32
-add list="at_ipv6" address=2a00:1498::/32
 add list="at_ipv6" address=2a00:1510::/32
 add list="at_ipv6" address=2a00:15c0::/29
 add list="at_ipv6" address=2a00:1610::/28

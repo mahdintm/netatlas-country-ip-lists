@@ -1049,6 +1049,7 @@ add list="it_ipv6" address=2a14:4c80::/29
 add list="it_ipv6" address=2a14:5b40::/29
 add list="it_ipv6" address=2a14:5cc0::/29
 add list="it_ipv6" address=2a14:70c0::/29
+add list="it_ipv6" address=2a14:8780::/29
 add list="it_ipv6" address=2a14:8e80::/32
 add list="it_ipv6" address=2a14:9380::/32
 add list="it_ipv6" address=2a14:9580::/29

@@ -348,6 +348,7 @@ add cz_ipv4 85.118.128.0/21 -exist
 add cz_ipv4 85.119.88.0/21 -exist
 add cz_ipv4 85.132.128.0/18 -exist
 add cz_ipv4 85.135.0.0/17 -exist
+add cz_ipv4 85.155.220.0/22 -exist
 add cz_ipv4 85.158.184.0/21 -exist
 add cz_ipv4 85.160.0.0/14 -exist
 add cz_ipv4 85.184.16.0/20 -exist
@@ -636,6 +637,7 @@ add cz_ipv4 130.193.8.0/21 -exist
 add cz_ipv4 130.193.16.0/21 -exist
 add cz_ipv4 131.117.192.0/21 -exist
 add cz_ipv4 131.117.208.0/21 -exist
+add cz_ipv4 136.148.184.0/23 -exist
 add cz_ipv4 137.98.0.0/16 -exist
 add cz_ipv4 138.226.224.0/21 -exist
 add cz_ipv4 139.28.116.0/22 -exist

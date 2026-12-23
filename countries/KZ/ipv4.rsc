@@ -259,6 +259,7 @@ add list="kz_ipv4" address=93.183.96.0/22
 add list="kz_ipv4" address=93.185.64.0/20
 add list="kz_ipv4" address=93.190.240.0/22
 add list="kz_ipv4" address=93.191.224.0/21
+add list="kz_ipv4" address=94.101.12.0/23
 add list="kz_ipv4" address=94.126.201.0/24
 add list="kz_ipv4" address=94.131.60.0/22
 add list="kz_ipv4" address=94.131.80.0/20

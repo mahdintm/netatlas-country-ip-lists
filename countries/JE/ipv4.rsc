@@ -6,6 +6,7 @@ add list="je_ipv4" address=5.42.128.0/21
 add list="je_ipv4" address=31.186.112.0/21
 add list="je_ipv4" address=37.156.38.0/23
 add list="je_ipv4" address=46.254.248.0/21
+add list="je_ipv4" address=80.224.176.0/24
 add list="je_ipv4" address=81.20.176.0/20
 add list="je_ipv4" address=82.112.128.0/19
 add list="je_ipv4" address=83.137.248.0/21

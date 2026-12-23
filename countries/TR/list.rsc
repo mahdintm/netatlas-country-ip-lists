@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/tr
 # Data: https://netatlas.negincloud.com/json_lists/tr.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1637 | IPv6 prefixes: 670
+# IPv4 prefixes: 1638 | IPv6 prefixes: 670
 /ip firewall address-list remove [/ip firewall address-list find list=TR]
 /ip firewall address-list
 :do { add address=2.56.60.0/22 list=TR} on-error={}
@@ -679,6 +679,7 @@
 :do { add address=153.56.252.0/23 list=TR} on-error={}
 :do { add address=153.56.254.0/24 list=TR} on-error={}
 :do { add address=155.223.0.0/16 list=TR} on-error={}
+:do { add address=157.173.35.0/24 list=TR} on-error={}
 :do { add address=158.94.208.0/22 list=TR} on-error={}
 :do { add address=158.94.216.0/24 list=TR} on-error={}
 :do { add address=159.20.64.0/19 list=TR} on-error={}

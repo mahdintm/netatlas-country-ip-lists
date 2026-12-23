@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/cz
 # Data: https://netatlas.negincloud.com/json_lists/cz.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1586 | IPv6 prefixes: 676
+# IPv4 prefixes: 1588 | IPv6 prefixes: 676
 /ip firewall address-list remove [/ip firewall address-list find list=CZ]
 /ip firewall address-list
 :do { add address=2.59.220.0/22 list=CZ} on-error={}
@@ -353,6 +353,7 @@
 :do { add address=85.119.88.0/21 list=CZ} on-error={}
 :do { add address=85.132.128.0/18 list=CZ} on-error={}
 :do { add address=85.135.0.0/17 list=CZ} on-error={}
+:do { add address=85.155.220.0/22 list=CZ} on-error={}
 :do { add address=85.158.184.0/21 list=CZ} on-error={}
 :do { add address=85.160.0.0/14 list=CZ} on-error={}
 :do { add address=85.184.16.0/20 list=CZ} on-error={}
@@ -641,6 +642,7 @@
 :do { add address=130.193.16.0/21 list=CZ} on-error={}
 :do { add address=131.117.192.0/21 list=CZ} on-error={}
 :do { add address=131.117.208.0/21 list=CZ} on-error={}
+:do { add address=136.148.184.0/23 list=CZ} on-error={}
 :do { add address=137.98.0.0/16 list=CZ} on-error={}
 :do { add address=138.226.224.0/21 list=CZ} on-error={}
 :do { add address=139.28.116.0/22 list=CZ} on-error={}

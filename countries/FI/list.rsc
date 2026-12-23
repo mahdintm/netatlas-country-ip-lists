@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/fi
 # Data: https://netatlas.negincloud.com/json_lists/fi.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 990 | IPv6 prefixes: 311
+# IPv4 prefixes: 989 | IPv6 prefixes: 311
 /ip firewall address-list remove [/ip firewall address-list find list=FI]
 /ip firewall address-list
 :do { add address=2.58.88.0/22 list=FI} on-error={}
@@ -318,7 +318,6 @@
 :do { add address=94.22.0.0/16 list=FI} on-error={}
 :do { add address=94.101.0.0/23 list=FI} on-error={}
 :do { add address=94.101.8.0/23 list=FI} on-error={}
-:do { add address=94.101.12.0/23 list=FI} on-error={}
 :do { add address=94.101.14.0/24 list=FI} on-error={}
 :do { add address=94.126.160.0/21 list=FI} on-error={}
 :do { add address=94.154.13.0/24 list=FI} on-error={}

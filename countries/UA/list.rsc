@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ua
 # Data: https://netatlas.negincloud.com/json_lists/ua.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 2663 | IPv6 prefixes: 623
+# IPv4 prefixes: 2666 | IPv6 prefixes: 624
 /ip firewall address-list remove [/ip firewall address-list find list=UA]
 /ip firewall address-list
 :do { add address=2.56.108.0/22 list=UA} on-error={}
@@ -512,7 +512,8 @@
 :do { add address=91.200.52.0/22 list=UA} on-error={}
 :do { add address=91.200.56.0/22 list=UA} on-error={}
 :do { add address=91.200.60.0/24 list=UA} on-error={}
-:do { add address=91.200.72.0/22 list=UA} on-error={}
+:do { add address=91.200.72.0/23 list=UA} on-error={}
+:do { add address=91.200.74.0/24 list=UA} on-error={}
 :do { add address=91.200.80.0/22 list=UA} on-error={}
 :do { add address=91.200.112.0/22 list=UA} on-error={}
 :do { add address=91.200.124.0/22 list=UA} on-error={}
@@ -1063,7 +1064,10 @@
 :do { add address=95.109.128.0/17 list=UA} on-error={}
 :do { add address=95.128.195.0/24 list=UA} on-error={}
 :do { add address=95.132.0.0/16 list=UA} on-error={}
-:do { add address=95.133.0.0/18 list=UA} on-error={}
+:do { add address=95.133.0.0/19 list=UA} on-error={}
+:do { add address=95.133.36.0/22 list=UA} on-error={}
+:do { add address=95.133.40.0/21 list=UA} on-error={}
+:do { add address=95.133.48.0/20 list=UA} on-error={}
 :do { add address=95.133.64.0/19 list=UA} on-error={}
 :do { add address=95.133.144.0/22 list=UA} on-error={}
 :do { add address=95.133.174.0/23 list=UA} on-error={}
@@ -1169,7 +1173,6 @@
 :do { add address=176.98.0.0/19 list=UA} on-error={}
 :do { add address=176.98.64.0/19 list=UA} on-error={}
 :do { add address=176.100.0.0/19 list=UA} on-error={}
-:do { add address=176.100.56.0/21 list=UA} on-error={}
 :do { add address=176.101.192.0/19 list=UA} on-error={}
 :do { add address=176.102.32.0/19 list=UA} on-error={}
 :do { add address=176.102.192.0/19 list=UA} on-error={}
@@ -3290,6 +3293,7 @@
 :do { add address=2a14:7280::/29 list=UA} on-error={}
 :do { add address=2a14:7e00::/29 list=UA} on-error={}
 :do { add address=2a14:9780::/29 list=UA} on-error={}
+:do { add address=2a14:9e00::/29 list=UA} on-error={}
 :do { add address=2a14:aa00::/32 list=UA} on-error={}
 :do { add address=2a14:b080::/29 list=UA} on-error={}
 :do { add address=2a14:fe00::/29 list=UA} on-error={}

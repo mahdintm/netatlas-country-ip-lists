@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ba
 # Data: https://netatlas.negincloud.com/json_lists/ba.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 160 | IPv6 prefixes: 39
+# IPv4 prefixes: 160 | IPv6 prefixes: 40
 /ip firewall address-list remove [/ip firewall address-list find list=BA]
 /ip firewall address-list
 :do { add address=5.43.64.0/18 list=BA} on-error={}
@@ -205,4 +205,5 @@
 :do { add address=2a0e:6580::/32 list=BA} on-error={}
 :do { add address=2a0e:8ac0::/29 list=BA} on-error={}
 :do { add address=2a12:1d80::/29 list=BA} on-error={}
+:do { add address=2a14:a100::/29 list=BA} on-error={}
 :do { add address=2a14:ce80::/29 list=BA} on-error={}

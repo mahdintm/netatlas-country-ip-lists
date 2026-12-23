@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/gb
 # Data: https://netatlas.negincloud.com/json_lists/gb.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 8289 | IPv6 prefixes: 2019
+# IPv4 prefixes: 8291 | IPv6 prefixes: 2017
 /ip firewall address-list remove [/ip firewall address-list find list=GB]
 /ip firewall address-list
 :do { add address=1.186.0.0/16 list=GB} on-error={}
@@ -1702,6 +1702,7 @@
 :do { add address=85.199.250.0/23 list=GB} on-error={}
 :do { add address=85.199.252.0/23 list=GB} on-error={}
 :do { add address=85.199.254.0/24 list=GB} on-error={}
+:do { add address=85.202.162.0/24 list=GB} on-error={}
 :do { add address=85.202.196.0/22 list=GB} on-error={}
 :do { add address=85.204.36.0/24 list=GB} on-error={}
 :do { add address=85.204.48.0/22 list=GB} on-error={}
@@ -3259,7 +3260,8 @@
 :do { add address=136.148.177.0/24 list=GB} on-error={}
 :do { add address=136.148.178.0/23 list=GB} on-error={}
 :do { add address=136.148.180.0/22 list=GB} on-error={}
-:do { add address=136.148.184.0/21 list=GB} on-error={}
+:do { add address=136.148.186.0/23 list=GB} on-error={}
+:do { add address=136.148.188.0/22 list=GB} on-error={}
 :do { add address=136.148.224.0/19 list=GB} on-error={}
 :do { add address=136.156.0.0/16 list=GB} on-error={}
 :do { add address=136.175.222.0/23 list=GB} on-error={}
@@ -3640,7 +3642,7 @@
 :do { add address=157.140.0.0/16 list=GB} on-error={}
 :do { add address=157.167.0.0/16 list=GB} on-error={}
 :do { add address=157.172.0.0/16 list=GB} on-error={}
-:do { add address=157.173.34.0/23 list=GB} on-error={}
+:do { add address=157.173.34.0/24 list=GB} on-error={}
 :do { add address=157.173.40.0/21 list=GB} on-error={}
 :do { add address=157.173.48.0/20 list=GB} on-error={}
 :do { add address=157.173.66.0/23 list=GB} on-error={}
@@ -4419,7 +4421,6 @@
 :do { add address=185.69.1.0/24 list=GB} on-error={}
 :do { add address=185.69.12.0/22 list=GB} on-error={}
 :do { add address=185.69.56.0/22 list=GB} on-error={}
-:do { add address=185.69.64.0/22 list=GB} on-error={}
 :do { add address=185.69.84.0/22 list=GB} on-error={}
 :do { add address=185.69.116.0/22 list=GB} on-error={}
 :do { add address=185.69.120.0/22 list=GB} on-error={}
@@ -5165,6 +5166,7 @@
 :do { add address=185.185.208.0/22 list=GB} on-error={}
 :do { add address=185.185.224.0/22 list=GB} on-error={}
 :do { add address=185.186.4.0/22 list=GB} on-error={}
+:do { add address=185.186.66.0/24 list=GB} on-error={}
 :do { add address=185.186.100.0/22 list=GB} on-error={}
 :do { add address=185.186.124.0/22 list=GB} on-error={}
 :do { add address=185.186.164.0/22 list=GB} on-error={}
@@ -8646,7 +8648,6 @@
 :do { add address=2a00:10f0::/32 list=GB} on-error={}
 :do { add address=2a00:1160::/29 list=GB} on-error={}
 :do { add address=2a00:11b8::/32 list=GB} on-error={}
-:do { add address=2a00:11c8::/32 list=GB} on-error={}
 :do { add address=2a00:11f0::/32 list=GB} on-error={}
 :do { add address=2a00:1260::/32 list=GB} on-error={}
 :do { add address=2a00:1288::/32 list=GB} on-error={}
@@ -9382,7 +9383,6 @@
 :do { add address=2a05:11c0::/29 list=GB} on-error={}
 :do { add address=2a05:1c80::/29 list=GB} on-error={}
 :do { add address=2a05:1d00::/29 list=GB} on-error={}
-:do { add address=2a05:2080::/29 list=GB} on-error={}
 :do { add address=2a05:2680::/29 list=GB} on-error={}
 :do { add address=2a05:26c0::/29 list=GB} on-error={}
 :do { add address=2a05:2a00::/29 list=GB} on-error={}

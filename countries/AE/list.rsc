@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ae
 # Data: https://netatlas.negincloud.com/json_lists/ae.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1234 | IPv6 prefixes: 599
+# IPv4 prefixes: 1236 | IPv6 prefixes: 599
 /ip firewall address-list remove [/ip firewall address-list find list=AE]
 /ip firewall address-list
 :do { add address=2.48.0.0/14 list=AE} on-error={}
@@ -593,6 +593,7 @@
 :do { add address=103.145.20.0/23 list=AE} on-error={}
 :do { add address=103.152.182.0/23 list=AE} on-error={}
 :do { add address=103.164.96.0/24 list=AE} on-error={}
+:do { add address=103.168.154.0/23 list=AE} on-error={}
 :do { add address=103.224.22.0/23 list=AE} on-error={}
 :do { add address=103.245.228.0/22 list=AE} on-error={}
 :do { add address=103.249.132.0/22 list=AE} on-error={}
@@ -694,6 +695,7 @@
 :do { add address=164.37.44.0/23 list=AE} on-error={}
 :do { add address=167.17.32.0/19 list=AE} on-error={}
 :do { add address=167.17.176.0/20 list=AE} on-error={}
+:do { add address=167.67.0.0/16 list=AE} on-error={}
 :do { add address=167.150.18.0/23 list=AE} on-error={}
 :do { add address=167.160.20.0/24 list=AE} on-error={}
 :do { add address=168.222.180.0/22 list=AE} on-error={}

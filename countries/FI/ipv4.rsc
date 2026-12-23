@@ -314,7 +314,6 @@ add list="fi_ipv4" address=93.191.120.0/21
 add list="fi_ipv4" address=94.22.0.0/16
 add list="fi_ipv4" address=94.101.0.0/23
 add list="fi_ipv4" address=94.101.8.0/23
-add list="fi_ipv4" address=94.101.12.0/23
 add list="fi_ipv4" address=94.101.14.0/24
 add list="fi_ipv4" address=94.126.160.0/21
 add list="fi_ipv4" address=94.154.13.0/24

@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/je
 # Data: https://netatlas.negincloud.com/json_lists/je.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 47 | IPv6 prefixes: 11
+# IPv4 prefixes: 48 | IPv6 prefixes: 11
 /ip firewall address-list remove [/ip firewall address-list find list=JE]
 /ip firewall address-list
 :do { add address=5.35.160.0/21 list=JE} on-error={}
@@ -10,6 +10,7 @@
 :do { add address=31.186.112.0/21 list=JE} on-error={}
 :do { add address=37.156.38.0/23 list=JE} on-error={}
 :do { add address=46.254.248.0/21 list=JE} on-error={}
+:do { add address=80.224.176.0/24 list=JE} on-error={}
 :do { add address=81.20.176.0/20 list=JE} on-error={}
 :do { add address=82.112.128.0/19 list=JE} on-error={}
 :do { add address=83.137.248.0/21 list=JE} on-error={}

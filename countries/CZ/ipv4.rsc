@@ -349,6 +349,7 @@ add list="cz_ipv4" address=85.118.128.0/21
 add list="cz_ipv4" address=85.119.88.0/21
 add list="cz_ipv4" address=85.132.128.0/18
 add list="cz_ipv4" address=85.135.0.0/17
+add list="cz_ipv4" address=85.155.220.0/22
 add list="cz_ipv4" address=85.158.184.0/21
 add list="cz_ipv4" address=85.160.0.0/14
 add list="cz_ipv4" address=85.184.16.0/20
@@ -637,6 +638,7 @@ add list="cz_ipv4" address=130.193.8.0/21
 add list="cz_ipv4" address=130.193.16.0/21
 add list="cz_ipv4" address=131.117.192.0/21
 add list="cz_ipv4" address=131.117.208.0/21
+add list="cz_ipv4" address=136.148.184.0/23
 add list="cz_ipv4" address=137.98.0.0/16
 add list="cz_ipv4" address=138.226.224.0/21
 add list="cz_ipv4" address=139.28.116.0/22

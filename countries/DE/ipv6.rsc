@@ -1692,7 +1692,6 @@ add list="de_ipv6" address=2a04:bf00::/29
 add list="de_ipv6" address=2a04:c4c0::/29
 add list="de_ipv6" address=2a04:c940::/29
 add list="de_ipv6" address=2a04:c9c0::/29
-add list="de_ipv6" address=2a04:cac0::/32
 add list="de_ipv6" address=2a04:ce40::/29
 add list="de_ipv6" address=2a04:cf40::/29
 add list="de_ipv6" address=2a04:d140::/29

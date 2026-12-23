@@ -2361,7 +2361,6 @@ add list="nl_ipv4" address=145.11.137.0/24
 add list="nl_ipv4" address=145.11.138.0/23
 add list="nl_ipv4" address=145.11.145.0/24
 add list="nl_ipv4" address=145.11.147.0/24
-add list="nl_ipv4" address=145.11.152.0/22
 add list="nl_ipv4" address=145.11.156.0/24
 add list="nl_ipv4" address=145.11.192.0/18
 add list="nl_ipv4" address=145.12.0.0/15
@@ -2534,6 +2533,7 @@ add list="nl_ipv4" address=152.89.84.0/22
 add list="nl_ipv4" address=152.89.152.0/22
 add list="nl_ipv4" address=152.89.200.0/22
 add list="nl_ipv4" address=152.114.192.0/22
+add list="nl_ipv4" address=153.70.128.0/18
 add list="nl_ipv4" address=153.78.128.0/17
 add list="nl_ipv4" address=155.2.176.0/20
 add list="nl_ipv4" address=155.2.192.0/19

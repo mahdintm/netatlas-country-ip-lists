@@ -1289,7 +1289,6 @@ add list="nl_ipv6" address=2a0d:800::/29
 add list="nl_ipv6" address=2a0d:c40::/29
 add list="nl_ipv6" address=2a0d:d40::/32
 add list="nl_ipv6" address=2a0d:1340::/29
-add list="nl_ipv6" address=2a0d:1400::/30
 add list="nl_ipv6" address=2a0d:2400::/29
 add list="nl_ipv6" address=2a0d:2580::/29
 add list="nl_ipv6" address=2a0d:2680::/29
