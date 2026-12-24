@@ -286,7 +286,6 @@ add list="tw_ipv4" address=103.162.84.0/23
 add list="tw_ipv4" address=103.164.130.0/23
 add list="tw_ipv4" address=103.166.81.0/24
 add list="tw_ipv4" address=103.167.250.0/23
-add list="tw_ipv4" address=103.168.154.0/23
 add list="tw_ipv4" address=103.168.156.0/23
 add list="tw_ipv4" address=103.169.46.0/23
 add list="tw_ipv4" address=103.169.106.0/23

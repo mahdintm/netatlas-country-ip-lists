@@ -1404,6 +1404,7 @@ add list="ua_ipv4" address=185.86.0.0/22
 add list="ua_ipv4" address=185.86.56.0/22
 add list="ua_ipv4" address=185.86.76.0/22
 add list="ua_ipv4" address=185.89.100.0/22
+add list="ua_ipv4" address=185.89.112.0/22
 add list="ua_ipv4" address=185.91.72.0/22
 add list="ua_ipv4" address=185.93.184.0/22
 add list="ua_ipv4" address=185.94.216.0/22

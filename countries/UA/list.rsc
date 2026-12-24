@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ua
 # Data: https://netatlas.negincloud.com/json_lists/ua.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 2666 | IPv6 prefixes: 624
+# IPv4 prefixes: 2667 | IPv6 prefixes: 624
 /ip firewall address-list remove [/ip firewall address-list find list=UA]
 /ip firewall address-list
 :do { add address=2.56.108.0/22 list=UA} on-error={}
@@ -1408,6 +1408,7 @@
 :do { add address=185.86.56.0/22 list=UA} on-error={}
 :do { add address=185.86.76.0/22 list=UA} on-error={}
 :do { add address=185.89.100.0/22 list=UA} on-error={}
+:do { add address=185.89.112.0/22 list=UA} on-error={}
 :do { add address=185.91.72.0/22 list=UA} on-error={}
 :do { add address=185.93.184.0/22 list=UA} on-error={}
 :do { add address=185.94.216.0/22 list=UA} on-error={}

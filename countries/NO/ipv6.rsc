@@ -460,4 +460,5 @@ add list="no_ipv6" address=2a14:9180::/32
 add list="no_ipv6" address=2a14:9980::/29
 add list="no_ipv6" address=2a14:9a80::/29
 add list="no_ipv6" address=2a14:9c80::/29
+add list="no_ipv6" address=2a14:b380::/29
 add list="no_ipv6" address=2a14:b580::/29

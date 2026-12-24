@@ -459,4 +459,5 @@ add no_ipv6 2a14:9180::/32 -exist
 add no_ipv6 2a14:9980::/29 -exist
 add no_ipv6 2a14:9a80::/29 -exist
 add no_ipv6 2a14:9c80::/29 -exist
+add no_ipv6 2a14:b380::/29 -exist
 add no_ipv6 2a14:b580::/29 -exist

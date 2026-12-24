@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ir
 # Data: https://netatlas.negincloud.com/json_lists/ir.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1752 | IPv6 prefixes: 578
+# IPv4 prefixes: 1751 | IPv6 prefixes: 578
 /ip firewall address-list remove [/ip firewall address-list find list=Iran]
 /ip firewall address-list
 :do { add address=2.57.3.0/24 list=Iran} on-error={}
@@ -996,7 +996,6 @@
 :do { add address=185.88.176.0/22 list=Iran} on-error={}
 :do { add address=185.88.252.0/22 list=Iran} on-error={}
 :do { add address=185.89.22.0/24 list=Iran} on-error={}
-:do { add address=185.89.112.0/22 list=Iran} on-error={}
 :do { add address=185.92.4.0/22 list=Iran} on-error={}
 :do { add address=185.92.8.0/22 list=Iran} on-error={}
 :do { add address=185.92.40.0/22 list=Iran} on-error={}

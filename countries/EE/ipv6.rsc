@@ -137,7 +137,6 @@ add list="ee_ipv6" address=2a11:1bc0::/29
 add list="ee_ipv6" address=2a11:2600::/29
 add list="ee_ipv6" address=2a11:3b80::/29
 add list="ee_ipv6" address=2a11:6a00::/29
-add list="ee_ipv6" address=2a11:9000::/29
 add list="ee_ipv6" address=2a11:cc40::/29
 add list="ee_ipv6" address=2a12:e00::/32
 add list="ee_ipv6" address=2a12:1200::/29
@@ -149,7 +148,6 @@ add list="ee_ipv6" address=2a12:8200::/29
 add list="ee_ipv6" address=2a12:8340::/29
 add list="ee_ipv6" address=2a12:9d40::/29
 add list="ee_ipv6" address=2a12:ab00::/29
-add list="ee_ipv6" address=2a12:bc40::/29
 add list="ee_ipv6" address=2a12:c740::/29
 add list="ee_ipv6" address=2a13:b80::/29
 add list="ee_ipv6" address=2a13:1c80::/29

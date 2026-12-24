@@ -250,6 +250,7 @@ add list="ca_ipv4" address=23.168.220.0/24
 add list="ca_ipv4" address=23.168.248.0/24
 add list="ca_ipv4" address=23.169.32.0/24
 add list="ca_ipv4" address=23.169.52.0/24
+add list="ca_ipv4" address=23.169.180.0/24
 add list="ca_ipv4" address=23.170.16.0/24
 add list="ca_ipv4" address=23.170.32.0/23
 add list="ca_ipv4" address=23.170.96.0/24

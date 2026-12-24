@@ -1275,7 +1275,7 @@
 :do { add address=93.115.32.0/24 list=RO} on-error={}
 :do { add address=93.115.34.0/23 list=RO} on-error={}
 :do { add address=93.115.40.0/21 list=RO} on-error={}
-:do { add address=93.115.52.0/22 list=RO} on-error={}
+:do { add address=93.115.52.0/23 list=RO} on-error={}
 :do { add address=93.115.58.0/24 list=RO} on-error={}
 :do { add address=93.115.98.0/23 list=RO} on-error={}
 :do { add address=93.115.100.0/23 list=RO} on-error={}

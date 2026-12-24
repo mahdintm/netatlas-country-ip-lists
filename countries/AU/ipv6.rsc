@@ -173,7 +173,6 @@ add list="au_ipv6" address=2001:df0:9e80::/48
 add list="au_ipv6" address=2001:df0:a000::/48
 add list="au_ipv6" address=2001:df0:a100::/48
 add list="au_ipv6" address=2001:df0:a600::/48
-add list="au_ipv6" address=2001:df0:a800::/48
 add list="au_ipv6" address=2001:df0:ab00::/48
 add list="au_ipv6" address=2001:df0:ab40::/48
 add list="au_ipv6" address=2001:df0:ad00::/48

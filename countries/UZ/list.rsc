@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/uz
 # Data: https://netatlas.negincloud.com/json_lists/uz.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 184 | IPv6 prefixes: 49
+# IPv4 prefixes: 184 | IPv6 prefixes: 50
 /ip firewall address-list remove [/ip firewall address-list find list=UZ]
 /ip firewall address-list
 :do { add address=5.133.120.0/22 list=UZ} on-error={}
@@ -240,3 +240,4 @@
 :do { add address=2a13:f100::/29 list=UZ} on-error={}
 :do { add address=2a14:4a00::/29 list=UZ} on-error={}
 :do { add address=2a14:8a80::/29 list=UZ} on-error={}
+:do { add address=2a14:b780::/29 list=UZ} on-error={}

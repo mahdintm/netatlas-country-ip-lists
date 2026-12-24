@@ -409,7 +409,6 @@ add list="nl_ipv6" address=2a00:5d60::/32
 add list="nl_ipv6" address=2a00:5ea0::/29
 add list="nl_ipv6" address=2a00:6960::/32
 add list="nl_ipv6" address=2a00:6fa0::/29
-add list="nl_ipv6" address=2a00:6fe0::/32
 add list="nl_ipv6" address=2a00:70c0::/32
 add list="nl_ipv6" address=2a00:7140::/29
 add list="nl_ipv6" address=2a00:7420::/32
@@ -1359,7 +1358,6 @@ add list="nl_ipv6" address=2a0e:4980::/32
 add list="nl_ipv6" address=2a0e:4e80::/29
 add list="nl_ipv6" address=2a0e:5200::/29
 add list="nl_ipv6" address=2a0e:5540::/29
-add list="nl_ipv6" address=2a0e:5700::/32
 add list="nl_ipv6" address=2a0e:5a00::/29
 add list="nl_ipv6" address=2a0e:5b40::/29
 add list="nl_ipv6" address=2a0e:5f40::/29

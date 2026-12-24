@@ -2826,7 +2826,6 @@ add list="gb_ipv4" address=95.140.48.0/20
 add list="gb_ipv4" address=95.141.16.0/20
 add list="gb_ipv4" address=95.141.144.0/20
 add list="gb_ipv4" address=95.141.160.0/20
-add list="gb_ipv4" address=95.141.244.0/24
 add list="gb_ipv4" address=95.141.249.0/24
 add list="gb_ipv4" address=95.142.148.0/24
 add list="gb_ipv4" address=95.142.151.0/24
@@ -3253,8 +3252,7 @@ add list="gb_ipv4" address=136.148.32.0/19
 add list="gb_ipv4" address=136.148.96.0/19
 add list="gb_ipv4" address=136.148.144.0/20
 add list="gb_ipv4" address=136.148.164.0/22
-add list="gb_ipv4" address=136.148.177.0/24
-add list="gb_ipv4" address=136.148.178.0/23
+add list="gb_ipv4" address=136.148.178.0/24
 add list="gb_ipv4" address=136.148.180.0/22
 add list="gb_ipv4" address=136.148.186.0/23
 add list="gb_ipv4" address=136.148.188.0/22

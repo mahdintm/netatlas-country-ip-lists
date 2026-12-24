@@ -494,6 +494,7 @@ add list="ph_ipv4" address=125.60.128.0/17
 add list="ph_ipv4" address=125.212.0.0/17
 add list="ph_ipv4" address=125.253.128.0/22
 add list="ph_ipv4" address=126.52.128.0/19
+add list="ph_ipv4" address=126.52.224.0/19
 add list="ph_ipv4" address=126.209.0.0/17
 add list="ph_ipv4" address=130.12.80.0/22
 add list="ph_ipv4" address=130.105.0.0/16
@@ -695,6 +696,7 @@ add list="ph_ipv4" address=192.227.1.0/24
 add list="ph_ipv4" address=192.227.2.0/23
 add list="ph_ipv4" address=192.227.4.0/22
 add list="ph_ipv4" address=192.227.8.0/21
+add list="ph_ipv4" address=192.231.137.0/24
 add list="ph_ipv4" address=198.15.18.0/24
 add list="ph_ipv4" address=198.200.1.0/24
 add list="ph_ipv4" address=198.200.2.0/23

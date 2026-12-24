@@ -308,6 +308,7 @@ add list="kz_ipv4" address=111.88.140.0/22
 add list="kz_ipv4" address=128.127.96.0/21
 add list="kz_ipv4" address=130.193.6.0/24
 add list="kz_ipv4" address=132.243.189.0/24
+add list="kz_ipv4" address=136.148.179.0/24
 add list="kz_ipv4" address=141.133.134.0/23
 add list="kz_ipv4" address=141.133.142.0/23
 add list="kz_ipv4" address=141.133.144.0/22

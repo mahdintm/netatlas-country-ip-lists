@@ -1587,7 +1587,7 @@ add list="jp_ipv4" address=126.32.0.0/12
 add list="jp_ipv4" address=126.48.0.0/14
 add list="jp_ipv4" address=126.52.0.0/17
 add list="jp_ipv4" address=126.52.160.0/19
-add list="jp_ipv4" address=126.52.192.0/18
+add list="jp_ipv4" address=126.52.192.0/19
 add list="jp_ipv4" address=126.53.0.0/16
 add list="jp_ipv4" address=126.54.0.0/15
 add list="jp_ipv4" address=126.56.0.0/13

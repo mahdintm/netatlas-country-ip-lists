@@ -1591,7 +1591,7 @@
 :do { add address=126.48.0.0/14 list=JP} on-error={}
 :do { add address=126.52.0.0/17 list=JP} on-error={}
 :do { add address=126.52.160.0/19 list=JP} on-error={}
-:do { add address=126.52.192.0/18 list=JP} on-error={}
+:do { add address=126.52.192.0/19 list=JP} on-error={}
 :do { add address=126.53.0.0/16 list=JP} on-error={}
 :do { add address=126.54.0.0/15 list=JP} on-error={}
 :do { add address=126.56.0.0/13 list=JP} on-error={}

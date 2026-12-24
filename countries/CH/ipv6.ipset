@@ -535,7 +535,6 @@ add ch_ipv6 2a06:56c0::/29 -exist
 add ch_ipv6 2a06:6400::/29 -exist
 add ch_ipv6 2a06:6540::/29 -exist
 add ch_ipv6 2a06:6700::/29 -exist
-add ch_ipv6 2a06:8280::/29 -exist
 add ch_ipv6 2a06:89c0::/29 -exist
 add ch_ipv6 2a06:8a00::/29 -exist
 add ch_ipv6 2a06:a840::/29 -exist

@@ -50,3 +50,4 @@ add list="uz_ipv6" address=2a13:9fc0::/29
 add list="uz_ipv6" address=2a13:f100::/29
 add list="uz_ipv6" address=2a14:4a00::/29
 add list="uz_ipv6" address=2a14:8a80::/29
+add list="uz_ipv6" address=2a14:b780::/29

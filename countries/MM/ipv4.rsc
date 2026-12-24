@@ -113,6 +113,7 @@ add list="mm_ipv4" address=103.139.206.0/24
 add list="mm_ipv4" address=103.139.208.0/23
 add list="mm_ipv4" address=103.142.39.0/24
 add list="mm_ipv4" address=103.142.144.0/23
+add list="mm_ipv4" address=103.143.88.0/23
 add list="mm_ipv4" address=103.143.246.0/23
 add list="mm_ipv4" address=103.144.8.0/23
 add list="mm_ipv4" address=103.144.224.0/23

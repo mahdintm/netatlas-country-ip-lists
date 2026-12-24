@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/me
 # Data: https://netatlas.negincloud.com/json_lists/me.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 41 | IPv6 prefixes: 19
+# IPv4 prefixes: 41 | IPv6 prefixes: 18
 /ip firewall address-list remove [/ip firewall address-list find list=ME]
 /ip firewall address-list
 :do { add address=31.204.192.0/18 list=ME} on-error={}
@@ -66,4 +66,3 @@
 :do { add address=2a0d:aa40::/29 list=ME} on-error={}
 :do { add address=2a0f:3bc0::/29 list=ME} on-error={}
 :do { add address=2a10:100::/30 list=ME} on-error={}
-:do { add address=2a13:2640::/29 list=ME} on-error={}

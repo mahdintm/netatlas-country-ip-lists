@@ -2401,7 +2401,7 @@ add list="br_ipv4" address=168.228.252.0/22
 add list="br_ipv4" address=168.232.0.0/20
 add list="br_ipv4" address=168.232.16.0/21
 add list="br_ipv4" address=168.232.24.0/22
-add list="br_ipv4" address=168.232.40.0/22
+add list="br_ipv4" address=168.232.40.0/21
 add list="br_ipv4" address=168.232.52.0/22
 add list="br_ipv4" address=168.232.56.0/21
 add list="br_ipv4" address=168.232.64.0/21
@@ -3011,13 +3011,7 @@ add list="br_ipv4" address=177.37.44.0/22
 add list="br_ipv4" address=177.37.48.0/20
 add list="br_ipv4" address=177.37.64.0/18
 add list="br_ipv4" address=177.37.128.0/17
-add list="br_ipv4" address=177.38.0.0/16
-add list="br_ipv4" address=177.39.0.0/17
-add list="br_ipv4" address=177.39.128.0/18
-add list="br_ipv4" address=177.39.192.0/21
-add list="br_ipv4" address=177.39.204.0/22
-add list="br_ipv4" address=177.39.208.0/20
-add list="br_ipv4" address=177.39.224.0/19
+add list="br_ipv4" address=177.38.0.0/15
 add list="br_ipv4" address=177.40.0.0/13
 add list="br_ipv4" address=177.48.0.0/14
 add list="br_ipv4" address=177.52.0.0/17
@@ -4784,6 +4778,7 @@ add list="br_ipv4" address=200.194.160.0/20
 add list="br_ipv4" address=200.194.176.0/21
 add list="br_ipv4" address=200.194.188.0/22
 add list="br_ipv4" address=200.194.192.0/19
+add list="br_ipv4" address=200.194.228.0/22
 add list="br_ipv4" address=200.194.232.0/21
 add list="br_ipv4" address=200.194.248.0/21
 add list="br_ipv4" address=200.195.0.0/16

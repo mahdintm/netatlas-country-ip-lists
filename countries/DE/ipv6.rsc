@@ -297,6 +297,8 @@ add list="de_ipv6" address=2001:678:147c::/48
 add list="de_ipv6" address=2001:678:1480::/48
 add list="de_ipv6" address=2001:678:1484::/48
 add list="de_ipv6" address=2001:678:148c::/48
+add list="de_ipv6" address=2001:678:14a0::/48
+add list="de_ipv6" address=2001:678:14a4::/48
 add list="de_ipv6" address=2001:67c:4::/48
 add list="de_ipv6" address=2001:67c:14::/48
 add list="de_ipv6" address=2001:67c:24::/48
@@ -2285,7 +2287,6 @@ add list="de_ipv6" address=2a0b:8840::/29
 add list="de_ipv6" address=2a0b:8980::/29
 add list="de_ipv6" address=2a0b:89c0::/29
 add list="de_ipv6" address=2a0b:8f00::/29
-add list="de_ipv6" address=2a0b:9040::/29
 add list="de_ipv6" address=2a0b:9940::/32
 add list="de_ipv6" address=2a0b:9a40::/29
 add list="de_ipv6" address=2a0b:9dc0::/29
@@ -2812,7 +2813,6 @@ add list="de_ipv6" address=2a10:80c0::/29
 add list="de_ipv6" address=2a10:8440::/29
 add list="de_ipv6" address=2a10:8480::/29
 add list="de_ipv6" address=2a10:8680::/29
-add list="de_ipv6" address=2a10:8f00::/29
 add list="de_ipv6" address=2a10:9040::/29
 add list="de_ipv6" address=2a10:9080::/29
 add list="de_ipv6" address=2a10:93c0::/29
@@ -3112,6 +3112,7 @@ add list="de_ipv6" address=2a14:a800::/29
 add list="de_ipv6" address=2a14:a880::/29
 add list="de_ipv6" address=2a14:ab80::/32
 add list="de_ipv6" address=2a14:ae80::/29
+add list="de_ipv6" address=2a14:b280::/29
 add list="de_ipv6" address=2a14:b500::/29
 add list="de_ipv6" address=2a14:bb80::/29
 add list="de_ipv6" address=2a14:c380::/29

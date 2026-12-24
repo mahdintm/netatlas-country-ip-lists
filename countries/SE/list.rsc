@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/se
 # Data: https://netatlas.negincloud.com/json_lists/se.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 2063 | IPv6 prefixes: 865
+# IPv4 prefixes: 2063 | IPv6 prefixes: 866
 /ip firewall address-list remove [/ip firewall address-list find list=SE]
 /ip firewall address-list
 :do { add address=2.0.0.0/15 list=SE} on-error={}
@@ -2143,6 +2143,7 @@
 :do { add address=2001:678:1430::/48 list=SE} on-error={}
 :do { add address=2001:678:1488::/48 list=SE} on-error={}
 :do { add address=2001:678:149c::/48 list=SE} on-error={}
+:do { add address=2001:678:14a8::/48 list=SE} on-error={}
 :do { add address=2001:67c:1c::/48 list=SE} on-error={}
 :do { add address=2001:67c:3c::/48 list=SE} on-error={}
 :do { add address=2001:67c:d8::/48 list=SE} on-error={}

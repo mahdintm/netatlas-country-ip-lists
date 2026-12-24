@@ -307,6 +307,7 @@ add kz_ipv4 111.88.140.0/22 -exist
 add kz_ipv4 128.127.96.0/21 -exist
 add kz_ipv4 130.193.6.0/24 -exist
 add kz_ipv4 132.243.189.0/24 -exist
+add kz_ipv4 136.148.179.0/24 -exist
 add kz_ipv4 141.133.134.0/23 -exist
 add kz_ipv4 141.133.142.0/23 -exist
 add kz_ipv4 141.133.144.0/22 -exist

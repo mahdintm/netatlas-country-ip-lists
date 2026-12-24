@@ -305,6 +305,7 @@ add ph_ipv6 2402:8220::/32 -exist
 add ph_ipv6 2402:8760::/32 -exist
 add ph_ipv6 2402:87e0::/32 -exist
 add ph_ipv6 2402:88a0::/32 -exist
+add ph_ipv6 2402:8ae0::/32 -exist
 add ph_ipv6 2402:ba00::/32 -exist
 add ph_ipv6 2402:fe00::/32 -exist
 add ph_ipv6 2403:240::/32 -exist

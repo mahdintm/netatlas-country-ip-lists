@@ -33,6 +33,7 @@ add list="ky_ipv4" address=207.211.224.0/21
 add list="ky_ipv4" address=208.82.216.0/22
 add list="ky_ipv4" address=208.157.144.0/21
 add list="ky_ipv4" address=208.168.224.0/19
+add list="ky_ipv4" address=208.169.64.0/19
 add list="ky_ipv4" address=209.27.52.0/22
 add list="ky_ipv4" address=209.27.60.0/22
 add list="ky_ipv4" address=216.25.44.0/22

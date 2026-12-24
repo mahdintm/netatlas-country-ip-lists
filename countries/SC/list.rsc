@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/sc
 # Data: https://netatlas.negincloud.com/json_lists/sc.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 812 | IPv6 prefixes: 727
+# IPv4 prefixes: 814 | IPv6 prefixes: 727
 /ip firewall address-list remove [/ip firewall address-list find list=SC]
 /ip firewall address-list
 :do { add address=2.56.10.0/24 list=SC} on-error={}
@@ -425,7 +425,9 @@
 :do { add address=149.170.146.0/24 list=SC} on-error={}
 :do { add address=151.237.176.0/20 list=SC} on-error={}
 :do { add address=152.89.198.0/23 list=SC} on-error={}
-:do { add address=152.228.96.0/20 list=SC} on-error={}
+:do { add address=152.228.96.0/21 list=SC} on-error={}
+:do { add address=152.228.104.0/22 list=SC} on-error={}
+:do { add address=152.228.108.0/23 list=SC} on-error={}
 :do { add address=152.234.160.0/20 list=SC} on-error={}
 :do { add address=153.80.0.0/17 list=SC} on-error={}
 :do { add address=153.80.128.0/19 list=SC} on-error={}

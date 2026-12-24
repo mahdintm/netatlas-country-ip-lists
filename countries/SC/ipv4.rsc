@@ -421,7 +421,9 @@ add list="sc_ipv4" address=149.3.170.0/24
 add list="sc_ipv4" address=149.170.146.0/24
 add list="sc_ipv4" address=151.237.176.0/20
 add list="sc_ipv4" address=152.89.198.0/23
-add list="sc_ipv4" address=152.228.96.0/20
+add list="sc_ipv4" address=152.228.96.0/21
+add list="sc_ipv4" address=152.228.104.0/22
+add list="sc_ipv4" address=152.228.108.0/23
 add list="sc_ipv4" address=152.234.160.0/20
 add list="sc_ipv4" address=153.80.0.0/17
 add list="sc_ipv4" address=153.80.128.0/19

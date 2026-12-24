@@ -107,8 +107,6 @@ add list="am_ipv4" address=131.162.72.0/21
 add list="am_ipv4" address=132.243.185.0/24
 add list="am_ipv4" address=132.243.186.0/23
 add list="am_ipv4" address=132.243.188.0/24
-add list="am_ipv4" address=137.44.168.0/21
-add list="am_ipv4" address=137.44.176.0/20
 add list="am_ipv4" address=137.44.216.0/21
 add list="am_ipv4" address=137.44.224.0/22
 add list="am_ipv4" address=141.136.64.0/19

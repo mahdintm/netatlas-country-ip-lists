@@ -26,7 +26,6 @@ add es_ipv4 2.152.47.0/24 -exist
 add es_ipv4 2.152.48.0/21 -exist
 add es_ipv4 2.152.56.0/23 -exist
 add es_ipv4 2.152.75.0/24 -exist
-add es_ipv4 2.152.102.0/23 -exist
 add es_ipv4 2.152.112.0/20 -exist
 add es_ipv4 2.152.160.0/20 -exist
 add es_ipv4 2.152.182.0/23 -exist

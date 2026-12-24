@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/kw
 # Data: https://netatlas.negincloud.com/json_lists/kw.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 133 | IPv6 prefixes: 36
+# IPv4 prefixes: 132 | IPv6 prefixes: 36
 /ip firewall address-list remove [/ip firewall address-list find list=KW]
 /ip firewall address-list
 :do { add address=5.182.132.0/22 list=KW} on-error={}
@@ -50,7 +50,6 @@
 :do { add address=94.29.128.0/17 list=KW} on-error={}
 :do { add address=94.128.0.0/15 list=KW} on-error={}
 :do { add address=94.187.160.0/19 list=KW} on-error={}
-:do { add address=94.187.208.0/20 list=KW} on-error={}
 :do { add address=94.187.224.0/19 list=KW} on-error={}
 :do { add address=95.66.0.0/17 list=KW} on-error={}
 :do { add address=109.71.188.0/23 list=KW} on-error={}

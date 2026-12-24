@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ky
 # Data: https://netatlas.negincloud.com/json_lists/ky.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 37 | IPv6 prefixes: 5
+# IPv4 prefixes: 38 | IPv6 prefixes: 5
 /ip firewall address-list remove [/ip firewall address-list find list=KY]
 /ip firewall address-list
 :do { add address=23.188.0.0/24 list=KY} on-error={}
@@ -37,6 +37,7 @@
 :do { add address=208.82.216.0/22 list=KY} on-error={}
 :do { add address=208.157.144.0/21 list=KY} on-error={}
 :do { add address=208.168.224.0/19 list=KY} on-error={}
+:do { add address=208.169.64.0/19 list=KY} on-error={}
 :do { add address=209.27.52.0/22 list=KY} on-error={}
 :do { add address=209.27.60.0/22 list=KY} on-error={}
 :do { add address=216.25.44.0/22 list=KY} on-error={}

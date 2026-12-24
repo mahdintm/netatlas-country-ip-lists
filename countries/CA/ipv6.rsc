@@ -112,6 +112,9 @@ add list="ca_ipv6" address=2602:81d:7000::/44
 add list="ca_ipv6" address=2602:81d:b000::/44
 add list="ca_ipv6" address=2602:81e:1000::/44
 add list="ca_ipv6" address=2602:81f:6000::/44
+add list="ca_ipv6" address=2602:f20d::/40
+add list="ca_ipv6" address=2602:f20f::/40
+add list="ca_ipv6" address=2602:f210::/36
 add list="ca_ipv6" address=2602:f218::/36
 add list="ca_ipv6" address=2602:f24a::/40
 add list="ca_ipv6" address=2602:f25d::/40

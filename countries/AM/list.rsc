@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/am
 # Data: https://netatlas.negincloud.com/json_lists/am.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 205 | IPv6 prefixes: 56
+# IPv4 prefixes: 203 | IPv6 prefixes: 56
 /ip firewall address-list remove [/ip firewall address-list find list=AM]
 /ip firewall address-list
 :do { add address=2.56.204.0/22 list=AM} on-error={}
@@ -111,8 +111,6 @@
 :do { add address=132.243.185.0/24 list=AM} on-error={}
 :do { add address=132.243.186.0/23 list=AM} on-error={}
 :do { add address=132.243.188.0/24 list=AM} on-error={}
-:do { add address=137.44.168.0/21 list=AM} on-error={}
-:do { add address=137.44.176.0/20 list=AM} on-error={}
 :do { add address=137.44.216.0/21 list=AM} on-error={}
 :do { add address=137.44.224.0/22 list=AM} on-error={}
 :do { add address=141.136.64.0/19 list=AM} on-error={}

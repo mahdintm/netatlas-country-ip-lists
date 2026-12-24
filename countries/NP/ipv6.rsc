@@ -136,6 +136,7 @@ add list="np_ipv6" address=2402:6640::/32
 add list="np_ipv6" address=2402:67e0::/32
 add list="np_ipv6" address=2402:7120::/32
 add list="np_ipv6" address=2402:7e60::/32
+add list="np_ipv6" address=2402:8b20::/32
 add list="np_ipv6" address=2402:a300::/32
 add list="np_ipv6" address=2403:3800::/32
 add list="np_ipv6" address=2403:ddc0::/32

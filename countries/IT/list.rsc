@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/it
 # Data: https://netatlas.negincloud.com/json_lists/it.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3397 | IPv6 prefixes: 1063
+# IPv4 prefixes: 3397 | IPv6 prefixes: 1062
 /ip firewall address-list remove [/ip firewall address-list find list=IT]
 /ip firewall address-list
 :do { add address=2.32.0.0/12 list=IT} on-error={}
@@ -4307,7 +4307,6 @@
 :do { add address=2a0f:d8c0::/29 list=IT} on-error={}
 :do { add address=2a0f:dd80::/29 list=IT} on-error={}
 :do { add address=2a0f:de80::/29 list=IT} on-error={}
-:do { add address=2a0f:df80::/29 list=IT} on-error={}
 :do { add address=2a0f:e880::/29 list=IT} on-error={}
 :do { add address=2a0f:f3c0::/29 list=IT} on-error={}
 :do { add address=2a0f:f600::/29 list=IT} on-error={}

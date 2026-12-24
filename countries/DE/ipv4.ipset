@@ -41,7 +41,7 @@ add de_ipv4 2.152.64.0/23 -exist
 add de_ipv4 2.152.74.0/24 -exist
 add de_ipv4 2.152.79.0/24 -exist
 add de_ipv4 2.152.94.0/23 -exist
-add de_ipv4 2.152.100.0/23 -exist
+add de_ipv4 2.152.100.0/22 -exist
 add de_ipv4 2.160.0.0/12 -exist
 add de_ipv4 2.200.0.0/13 -exist
 add de_ipv4 2.208.0.0/13 -exist
@@ -2476,6 +2476,7 @@ add de_ipv4 93.113.205.0/24 -exist
 add de_ipv4 93.113.208.0/22 -exist
 add de_ipv4 93.114.60.0/22 -exist
 add de_ipv4 93.115.33.0/24 -exist
+add de_ipv4 93.115.54.0/23 -exist
 add de_ipv4 93.115.248.0/22 -exist
 add de_ipv4 93.118.0.0/19 -exist
 add de_ipv4 93.119.240.0/20 -exist
@@ -2942,7 +2943,7 @@ add de_ipv4 135.132.144.0/20 -exist
 add de_ipv4 135.181.0.0/16 -exist
 add de_ipv4 136.148.160.0/22 -exist
 add de_ipv4 136.148.168.0/22 -exist
-add de_ipv4 136.148.176.0/24 -exist
+add de_ipv4 136.148.176.0/23 -exist
 add de_ipv4 136.157.0.0/16 -exist
 add de_ipv4 136.172.0.0/16 -exist
 add de_ipv4 136.199.0.0/16 -exist

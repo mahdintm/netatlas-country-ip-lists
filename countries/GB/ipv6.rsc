@@ -2010,6 +2010,7 @@ add list="gb_ipv6" address=2a14:a080::/29
 add list="gb_ipv6" address=2a14:a500::/29
 add list="gb_ipv6" address=2a14:a900::/29
 add list="gb_ipv6" address=2a14:ab00::/29
+add list="gb_ipv6" address=2a14:ad00::/29
 add list="gb_ipv6" address=2a14:bd80::/32
 add list="gb_ipv6" address=2a14:c100::/29
 add list="gb_ipv6" address=2a14:c280::/32

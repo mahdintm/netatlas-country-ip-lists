@@ -800,6 +800,7 @@ add list="br_ipv6" address=2804:454::/32
 add list="br_ipv6" address=2804:458::/32
 add list="br_ipv6" address=2804:45c::/32
 add list="br_ipv6" address=2804:464::/32
+add list="br_ipv6" address=2804:46c::/32
 add list="br_ipv6" address=2804:470::/32
 add list="br_ipv6" address=2804:474::/32
 add list="br_ipv6" address=2804:478::/32
@@ -3061,6 +3062,7 @@ add list="br_ipv6" address=2804:3054::/32
 add list="br_ipv6" address=2804:305c::/32
 add list="br_ipv6" address=2804:3060::/32
 add list="br_ipv6" address=2804:3064::/32
+add list="br_ipv6" address=2804:3068::/32
 add list="br_ipv6" address=2804:3074::/32
 add list="br_ipv6" address=2804:3078::/32
 add list="br_ipv6" address=2804:307c::/32

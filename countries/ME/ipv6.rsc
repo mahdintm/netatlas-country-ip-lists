@@ -19,4 +19,3 @@ add list="me_ipv6" address=2a0c:60c0::/29
 add list="me_ipv6" address=2a0d:aa40::/29
 add list="me_ipv6" address=2a0f:3bc0::/29
 add list="me_ipv6" address=2a10:100::/30
-add list="me_ipv6" address=2a13:2640::/29

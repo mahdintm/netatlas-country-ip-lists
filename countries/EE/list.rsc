@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ee
 # Data: https://netatlas.negincloud.com/json_lists/ee.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 478 | IPv6 prefixes: 170
+# IPv4 prefixes: 478 | IPv6 prefixes: 168
 /ip firewall address-list remove [/ip firewall address-list find list=EE]
 /ip firewall address-list
 :do { add address=2.57.220.0/22 list=EE} on-error={}
@@ -621,7 +621,6 @@
 :do { add address=2a11:2600::/29 list=EE} on-error={}
 :do { add address=2a11:3b80::/29 list=EE} on-error={}
 :do { add address=2a11:6a00::/29 list=EE} on-error={}
-:do { add address=2a11:9000::/29 list=EE} on-error={}
 :do { add address=2a11:cc40::/29 list=EE} on-error={}
 :do { add address=2a12:e00::/32 list=EE} on-error={}
 :do { add address=2a12:1200::/29 list=EE} on-error={}
@@ -633,7 +632,6 @@
 :do { add address=2a12:8340::/29 list=EE} on-error={}
 :do { add address=2a12:9d40::/29 list=EE} on-error={}
 :do { add address=2a12:ab00::/29 list=EE} on-error={}
-:do { add address=2a12:bc40::/29 list=EE} on-error={}
 :do { add address=2a12:c740::/29 list=EE} on-error={}
 :do { add address=2a13:b80::/29 list=EE} on-error={}
 :do { add address=2a13:1c80::/29 list=EE} on-error={}

@@ -46,7 +46,6 @@ add list="kw_ipv4" address=93.191.64.0/21
 add list="kw_ipv4" address=94.29.128.0/17
 add list="kw_ipv4" address=94.128.0.0/15
 add list="kw_ipv4" address=94.187.160.0/19
-add list="kw_ipv4" address=94.187.208.0/20
 add list="kw_ipv4" address=94.187.224.0/19
 add list="kw_ipv4" address=95.66.0.0/17
 add list="kw_ipv4" address=109.71.188.0/23

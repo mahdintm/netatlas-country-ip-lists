@@ -7662,6 +7662,7 @@ add list="us_ipv4" address=95.85.0.0/18
 add list="us_ipv4" address=95.128.158.0/24
 add list="us_ipv4" address=95.129.36.0/22
 add list="us_ipv4" address=95.140.224.0/20
+add list="us_ipv4" address=95.141.244.0/24
 add list="us_ipv4" address=95.141.253.0/24
 add list="us_ipv4" address=95.143.32.0/20
 add list="us_ipv4" address=95.163.148.0/22
@@ -8930,6 +8931,7 @@ add list="us_ipv4" address=119.13.242.0/23
 add list="us_ipv4" address=119.13.244.0/22
 add list="us_ipv4" address=119.148.64.0/19
 add list="us_ipv4" address=119.252.108.0/22
+add list="us_ipv4" address=120.180.0.0/14
 add list="us_ipv4" address=121.46.124.0/22
 add list="us_ipv4" address=121.91.0.0/19
 add list="us_ipv4" address=121.91.64.0/20
@@ -11907,7 +11909,6 @@ add list="us_ipv4" address=153.62.0.0/15
 add list="us_ipv4" address=153.64.0.0/14
 add list="us_ipv4" address=153.69.0.0/16
 add list="us_ipv4" address=153.70.0.0/17
-add list="us_ipv4" address=153.70.128.0/18
 add list="us_ipv4" address=153.71.0.0/16
 add list="us_ipv4" address=153.72.0.0/15
 add list="us_ipv4" address=153.74.0.0/16
@@ -13875,7 +13876,9 @@ add list="us_ipv4" address=167.20.0.0/14
 add list="us_ipv4" address=167.24.0.0/14
 add list="us_ipv4" address=167.29.0.0/16
 add list="us_ipv4" address=167.31.0.0/16
-add list="us_ipv4" address=167.64.0.0/13
+add list="us_ipv4" address=167.64.0.0/15
+add list="us_ipv4" address=167.66.0.0/16
+add list="us_ipv4" address=167.68.0.0/14
 add list="us_ipv4" address=167.72.0.0/15
 add list="us_ipv4" address=167.75.0.0/16
 add list="us_ipv4" address=167.76.0.0/14
@@ -18511,7 +18514,7 @@ add list="us_ipv4" address=192.131.248.0/24
 add list="us_ipv4" address=192.131.253.0/24
 add list="us_ipv4" address=192.131.254.0/23
 add list="us_ipv4" address=192.132.1.0/24
-add list="us_ipv4" address=192.132.2.0/23
+add list="us_ipv4" address=192.132.3.0/24
 add list="us_ipv4" address=192.132.4.0/22
 add list="us_ipv4" address=192.132.8.0/24
 add list="us_ipv4" address=192.132.12.0/23
@@ -28573,7 +28576,9 @@ add list="us_ipv4" address=208.167.224.0/19
 add list="us_ipv4" address=208.168.0.0/17
 add list="us_ipv4" address=208.168.128.0/18
 add list="us_ipv4" address=208.168.192.0/19
-add list="us_ipv4" address=208.169.0.0/16
+add list="us_ipv4" address=208.169.0.0/18
+add list="us_ipv4" address=208.169.96.0/19
+add list="us_ipv4" address=208.169.128.0/17
 add list="us_ipv4" address=208.170.0.0/15
 add list="us_ipv4" address=208.172.0.0/16
 add list="us_ipv4" address=208.173.0.0/17

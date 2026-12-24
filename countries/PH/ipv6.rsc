@@ -306,6 +306,7 @@ add list="ph_ipv6" address=2402:8220::/32
 add list="ph_ipv6" address=2402:8760::/32
 add list="ph_ipv6" address=2402:87e0::/32
 add list="ph_ipv6" address=2402:88a0::/32
+add list="ph_ipv6" address=2402:8ae0::/32
 add list="ph_ipv6" address=2402:ba00::/32
 add list="ph_ipv6" address=2402:fe00::/32
 add list="ph_ipv6" address=2403:240::/32

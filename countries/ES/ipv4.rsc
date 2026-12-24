@@ -27,7 +27,6 @@ add list="es_ipv4" address=2.152.47.0/24
 add list="es_ipv4" address=2.152.48.0/21
 add list="es_ipv4" address=2.152.56.0/23
 add list="es_ipv4" address=2.152.75.0/24
-add list="es_ipv4" address=2.152.102.0/23
 add list="es_ipv4" address=2.152.112.0/20
 add list="es_ipv4" address=2.152.160.0/20
 add list="es_ipv4" address=2.152.182.0/23

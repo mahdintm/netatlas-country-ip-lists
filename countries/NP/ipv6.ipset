@@ -135,6 +135,7 @@ add np_ipv6 2402:6640::/32 -exist
 add np_ipv6 2402:67e0::/32 -exist
 add np_ipv6 2402:7120::/32 -exist
 add np_ipv6 2402:7e60::/32 -exist
+add np_ipv6 2402:8b20::/32 -exist
 add np_ipv6 2402:a300::/32 -exist
 add np_ipv6 2403:3800::/32 -exist
 add np_ipv6 2403:ddc0::/32 -exist

@@ -992,7 +992,6 @@ add list="ir_ipv4" address=185.88.152.0/22
 add list="ir_ipv4" address=185.88.176.0/22
 add list="ir_ipv4" address=185.88.252.0/22
 add list="ir_ipv4" address=185.89.22.0/24
-add list="ir_ipv4" address=185.89.112.0/22
 add list="ir_ipv4" address=185.92.4.0/22
 add list="ir_ipv4" address=185.92.8.0/22
 add list="ir_ipv4" address=185.92.40.0/22
