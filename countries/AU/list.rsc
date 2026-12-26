@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/au
 # Data: https://netatlas.negincloud.com/json_lists/au.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 5676 | IPv6 prefixes: 1669
+# IPv4 prefixes: 5677 | IPv6 prefixes: 1667
 /ip firewall address-list remove [/ip firewall address-list find list=AU]
 /ip firewall address-list
 :do { add address=1.0.0.0/24 list=AU} on-error={}
@@ -481,7 +481,6 @@
 :do { add address=103.14.230.0/24 list=AU} on-error={}
 :do { add address=103.14.252.0/22 list=AU} on-error={}
 :do { add address=103.15.72.0/23 list=AU} on-error={}
-:do { add address=103.15.128.0/22 list=AU} on-error={}
 :do { add address=103.15.148.0/22 list=AU} on-error={}
 :do { add address=103.15.162.0/23 list=AU} on-error={}
 :do { add address=103.15.168.0/22 list=AU} on-error={}
@@ -1095,7 +1094,6 @@
 :do { add address=103.100.120.0/22 list=AU} on-error={}
 :do { add address=103.100.148.0/23 list=AU} on-error={}
 :do { add address=103.100.194.0/24 list=AU} on-error={}
-:do { add address=103.100.196.0/22 list=AU} on-error={}
 :do { add address=103.100.224.0/22 list=AU} on-error={}
 :do { add address=103.101.128.0/22 list=AU} on-error={}
 :do { add address=103.101.133.0/24 list=AU} on-error={}
@@ -2009,7 +2007,7 @@
 :do { add address=103.235.204.0/23 list=AU} on-error={}
 :do { add address=103.236.118.0/24 list=AU} on-error={}
 :do { add address=103.236.162.0/23 list=AU} on-error={}
-:do { add address=103.236.202.0/23 list=AU} on-error={}
+:do { add address=103.236.203.0/24 list=AU} on-error={}
 :do { add address=103.237.16.0/22 list=AU} on-error={}
 :do { add address=103.237.50.0/23 list=AU} on-error={}
 :do { add address=103.237.81.0/24 list=AU} on-error={}
@@ -3277,10 +3275,12 @@
 :do { add address=192.231.59.0/24 list=AU} on-error={}
 :do { add address=192.231.127.0/24 list=AU} on-error={}
 :do { add address=192.231.136.0/24 list=AU} on-error={}
+:do { add address=192.231.144.0/24 list=AU} on-error={}
 :do { add address=192.231.166.0/23 list=AU} on-error={}
 :do { add address=192.231.168.0/24 list=AU} on-error={}
 :do { add address=192.231.203.0/24 list=AU} on-error={}
 :do { add address=192.231.212.0/24 list=AU} on-error={}
+:do { add address=192.231.218.0/24 list=AU} on-error={}
 :do { add address=192.232.128.0/19 list=AU} on-error={}
 :do { add address=192.234.231.0/24 list=AU} on-error={}
 :do { add address=192.234.245.0/24 list=AU} on-error={}
@@ -3775,6 +3775,7 @@
 :do { add address=202.169.16.0/21 list=AU} on-error={}
 :do { add address=202.169.96.0/19 list=AU} on-error={}
 :do { add address=202.169.176.0/21 list=AU} on-error={}
+:do { add address=202.170.73.0/24 list=AU} on-error={}
 :do { add address=202.171.96.0/20 list=AU} on-error={}
 :do { add address=202.171.160.0/19 list=AU} on-error={}
 :do { add address=202.171.238.0/24 list=AU} on-error={}
@@ -6699,7 +6700,6 @@
 :do { add address=2401:b880::/32 list=AU} on-error={}
 :do { add address=2401:bc20::/32 list=AU} on-error={}
 :do { add address=2401:c0e0::/32 list=AU} on-error={}
-:do { add address=2401:c1c0::/32 list=AU} on-error={}
 :do { add address=2401:c240::/32 list=AU} on-error={}
 :do { add address=2401:c2c0::/32 list=AU} on-error={}
 :do { add address=2401:c2e0::/32 list=AU} on-error={}
@@ -7069,7 +7069,6 @@
 :do { add address=2404:d700::/32 list=AU} on-error={}
 :do { add address=2404:d980::/32 list=AU} on-error={}
 :do { add address=2404:da00::/32 list=AU} on-error={}
-:do { add address=2404:dd00::/32 list=AU} on-error={}
 :do { add address=2404:de00::/32 list=AU} on-error={}
 :do { add address=2404:e440::/32 list=AU} on-error={}
 :do { add address=2404:ea00::/32 list=AU} on-error={}

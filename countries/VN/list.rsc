@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/vn
 # Data: https://netatlas.negincloud.com/json_lists/vn.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1275 | IPv6 prefixes: 961
+# IPv4 prefixes: 1275 | IPv6 prefixes: 963
 /ip firewall address-list remove [/ip firewall address-list find list=VN]
 /ip firewall address-list
 :do { add address=1.52.0.0/14 list=VN} on-error={}
@@ -1299,6 +1299,8 @@
 :do { add address=2001:df0:2e8::/48 list=VN} on-error={}
 :do { add address=2001:df0:7e0::/48 list=VN} on-error={}
 :do { add address=2001:df0:8e0::/48 list=VN} on-error={}
+:do { add address=2001:df0:ea0::/48 list=VN} on-error={}
+:do { add address=2001:df0:ee0::/48 list=VN} on-error={}
 :do { add address=2001:df0:1380::/48 list=VN} on-error={}
 :do { add address=2001:df0:17c0::/48 list=VN} on-error={}
 :do { add address=2001:df0:1a40::/48 list=VN} on-error={}

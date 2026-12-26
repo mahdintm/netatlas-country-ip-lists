@@ -49,7 +49,6 @@ add list="nz_ipv4" address=45.112.60.0/22
 add list="nz_ipv4" address=45.113.8.0/22
 add list="nz_ipv4" address=45.117.36.0/22
 add list="nz_ipv4" address=45.118.188.0/22
-add list="nz_ipv4" address=45.119.100.0/22
 add list="nz_ipv4" address=45.120.116.0/22
 add list="nz_ipv4" address=45.123.208.0/22
 add list="nz_ipv4" address=45.125.168.0/22
@@ -90,7 +89,6 @@ add list="nz_ipv4" address=103.4.152.0/22
 add list="nz_ipv4" address=103.5.28.0/24
 add list="nz_ipv4" address=103.5.71.0/24
 add list="nz_ipv4" address=103.5.72.0/22
-add list="nz_ipv4" address=103.5.80.0/22
 add list="nz_ipv4" address=103.5.108.0/22
 add list="nz_ipv4" address=103.5.156.0/22
 add list="nz_ipv4" address=103.5.224.0/22
@@ -825,8 +823,6 @@ add list="nz_ipv4" address=202.14.142.0/24
 add list="nz_ipv4" address=202.14.167.0/24
 add list="nz_ipv4" address=202.14.168.0/24
 add list="nz_ipv4" address=202.14.216.0/23
-add list="nz_ipv4" address=202.14.252.0/23
-add list="nz_ipv4" address=202.14.254.0/24
 add list="nz_ipv4" address=202.20.0.0/21
 add list="nz_ipv4" address=202.20.32.0/19
 add list="nz_ipv4" address=202.20.65.0/24
@@ -936,7 +932,6 @@ add list="nz_ipv4" address=202.36.178.0/23
 add list="nz_ipv4" address=202.36.181.0/24
 add list="nz_ipv4" address=202.36.182.0/23
 add list="nz_ipv4" address=202.36.185.0/24
-add list="nz_ipv4" address=202.36.192.0/22
 add list="nz_ipv4" address=202.36.197.0/24
 add list="nz_ipv4" address=202.36.199.0/24
 add list="nz_ipv4" address=202.36.202.0/24

@@ -127,7 +127,7 @@ add list="kz_ipv4" address=82.200.128.0/17
 add list="kz_ipv4" address=83.97.77.0/24
 add list="kz_ipv4" address=83.136.220.0/24
 add list="kz_ipv4" address=83.141.96.0/20
-add list="kz_ipv4" address=84.38.1.0/24
+add list="kz_ipv4" address=84.38.0.0/23
 add list="kz_ipv4" address=84.38.4.0/23
 add list="kz_ipv4" address=84.240.192.0/18
 add list="kz_ipv4" address=84.252.156.0/22

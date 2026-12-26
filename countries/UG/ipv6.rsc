@@ -14,6 +14,7 @@ add list="ug_ipv6" address=2001:43ff::/48
 add list="ug_ipv6" address=2001:43ff:2800::/48
 add list="ug_ipv6" address=2c0f:3a0::/32
 add list="ug_ipv6" address=2c0f:1dc0::/32
+add list="ug_ipv6" address=2c0f:2120::/32
 add list="ug_ipv6" address=2c0f:3d00::/32
 add list="ug_ipv6" address=2c0f:4540::/32
 add list="ug_ipv6" address=2c0f:4b00::/32

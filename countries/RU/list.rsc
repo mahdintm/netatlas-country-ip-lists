@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ru
 # Data: https://netatlas.negincloud.com/json_lists/ru.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 8710 | IPv6 prefixes: 2159
+# IPv4 prefixes: 8711 | IPv6 prefixes: 2159
 /ip firewall address-list remove [/ip firewall address-list find list=RU]
 /ip firewall address-list
 :do { add address=2.56.24.0/22 list=RU} on-error={}
@@ -1805,7 +1805,6 @@
 :do { add address=84.22.128.0/19 list=RU} on-error={}
 :do { add address=84.22.192.0/19 list=RU} on-error={}
 :do { add address=84.23.32.0/19 list=RU} on-error={}
-:do { add address=84.38.0.0/24 list=RU} on-error={}
 :do { add address=84.38.2.0/23 list=RU} on-error={}
 :do { add address=84.38.6.0/23 list=RU} on-error={}
 :do { add address=84.38.176.0/20 list=RU} on-error={}
@@ -4570,6 +4569,7 @@
 :do { add address=152.89.132.0/22 list=RU} on-error={}
 :do { add address=152.89.196.0/24 list=RU} on-error={}
 :do { add address=152.89.216.0/22 list=RU} on-error={}
+:do { add address=152.228.109.0/24 list=RU} on-error={}
 :do { add address=152.228.110.0/23 list=RU} on-error={}
 :do { add address=152.228.112.0/20 list=RU} on-error={}
 :do { add address=153.51.32.0/19 list=RU} on-error={}
@@ -4579,6 +4579,7 @@
 :do { add address=153.76.178.0/23 list=RU} on-error={}
 :do { add address=153.79.176.0/20 list=RU} on-error={}
 :do { add address=153.80.163.0/24 list=RU} on-error={}
+:do { add address=153.80.171.0/24 list=RU} on-error={}
 :do { add address=153.80.172.0/22 list=RU} on-error={}
 :do { add address=153.80.176.0/20 list=RU} on-error={}
 :do { add address=153.80.224.0/19 list=RU} on-error={}
@@ -8816,6 +8817,7 @@
 :do { add address=2001:678:12b0::/48 list=RU} on-error={}
 :do { add address=2001:678:13e0::/48 list=RU} on-error={}
 :do { add address=2001:678:143c::/48 list=RU} on-error={}
+:do { add address=2001:678:14ac::/48 list=RU} on-error={}
 :do { add address=2001:67c:20::/48 list=RU} on-error={}
 :do { add address=2001:67c:84::/48 list=RU} on-error={}
 :do { add address=2001:67c:e8::/48 list=RU} on-error={}
@@ -9879,7 +9881,6 @@
 :do { add address=2a07:6c00::/29 list=RU} on-error={}
 :do { add address=2a07:7180::/29 list=RU} on-error={}
 :do { add address=2a07:7dc0::/29 list=RU} on-error={}
-:do { add address=2a07:7e40::/29 list=RU} on-error={}
 :do { add address=2a07:82c0::/29 list=RU} on-error={}
 :do { add address=2a07:8340::/29 list=RU} on-error={}
 :do { add address=2a07:8540::/29 list=RU} on-error={}
@@ -10110,7 +10111,6 @@
 :do { add address=2a0b:4140::/29 list=RU} on-error={}
 :do { add address=2a0b:4300::/29 list=RU} on-error={}
 :do { add address=2a0b:4380::/29 list=RU} on-error={}
-:do { add address=2a0b:43c0::/29 list=RU} on-error={}
 :do { add address=2a0b:44c0::/29 list=RU} on-error={}
 :do { add address=2a0b:4800::/29 list=RU} on-error={}
 :do { add address=2a0b:4880::/29 list=RU} on-error={}
@@ -10870,6 +10870,7 @@
 :do { add address=2a14:9700::/29 list=RU} on-error={}
 :do { add address=2a14:a400::/29 list=RU} on-error={}
 :do { add address=2a14:b480::/29 list=RU} on-error={}
+:do { add address=2a14:be80::/29 list=RU} on-error={}
 :do { add address=2a14:cf00::/29 list=RU} on-error={}
 :do { add address=2a14:db00::/29 list=RU} on-error={}
 :do { add address=2a14:e080::/29 list=RU} on-error={}

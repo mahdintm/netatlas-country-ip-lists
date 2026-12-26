@@ -8,6 +8,7 @@ add list="pk_ipv6" address=2001:df0:279::/48
 add list="pk_ipv6" address=2001:df0:2cb::/48
 add list="pk_ipv6" address=2001:df0:a20::/48
 add list="pk_ipv6" address=2001:df0:ca0::/48
+add list="pk_ipv6" address=2001:df0:e60::/48
 add list="pk_ipv6" address=2001:df0:16c0::/48
 add list="pk_ipv6" address=2001:df0:2c80::/48
 add list="pk_ipv6" address=2001:df0:2d40::/48
@@ -299,7 +300,6 @@ add list="pk_ipv6" address=2402:7c00::/32
 add list="pk_ipv6" address=2402:7c20::/32
 add list="pk_ipv6" address=2402:7fe0::/32
 add list="pk_ipv6" address=2402:86a0::/32
-add list="pk_ipv6" address=2402:8a60::/32
 add list="pk_ipv6" address=2402:9640::/32
 add list="pk_ipv6" address=2402:9ec0::/32
 add list="pk_ipv6" address=2402:a2c0::/32

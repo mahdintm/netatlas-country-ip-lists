@@ -23,6 +23,7 @@ add list="ug_ipv4" address=102.80.0.0/13
 add list="ug_ipv4" address=102.134.140.0/22
 add list="ug_ipv4" address=102.134.144.0/21
 add list="ug_ipv4" address=102.164.120.0/24
+add list="ug_ipv4" address=102.200.80.0/22
 add list="ug_ipv4" address=102.200.127.0/24
 add list="ug_ipv4" address=102.201.60.0/22
 add list="ug_ipv4" address=102.201.172.0/22

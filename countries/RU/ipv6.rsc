@@ -100,6 +100,7 @@ add list="ru_ipv6" address=2001:678:11d4::/48
 add list="ru_ipv6" address=2001:678:12b0::/48
 add list="ru_ipv6" address=2001:678:13e0::/48
 add list="ru_ipv6" address=2001:678:143c::/48
+add list="ru_ipv6" address=2001:678:14ac::/48
 add list="ru_ipv6" address=2001:67c:20::/48
 add list="ru_ipv6" address=2001:67c:84::/48
 add list="ru_ipv6" address=2001:67c:e8::/48
@@ -1163,7 +1164,6 @@ add list="ru_ipv6" address=2a07:6940::/29
 add list="ru_ipv6" address=2a07:6c00::/29
 add list="ru_ipv6" address=2a07:7180::/29
 add list="ru_ipv6" address=2a07:7dc0::/29
-add list="ru_ipv6" address=2a07:7e40::/29
 add list="ru_ipv6" address=2a07:82c0::/29
 add list="ru_ipv6" address=2a07:8340::/29
 add list="ru_ipv6" address=2a07:8540::/29
@@ -1394,7 +1394,6 @@ add list="ru_ipv6" address=2a0b:3900::/29
 add list="ru_ipv6" address=2a0b:4140::/29
 add list="ru_ipv6" address=2a0b:4300::/29
 add list="ru_ipv6" address=2a0b:4380::/29
-add list="ru_ipv6" address=2a0b:43c0::/29
 add list="ru_ipv6" address=2a0b:44c0::/29
 add list="ru_ipv6" address=2a0b:4800::/29
 add list="ru_ipv6" address=2a0b:4880::/29
@@ -2154,6 +2153,7 @@ add list="ru_ipv6" address=2a14:7fc0::/29
 add list="ru_ipv6" address=2a14:9700::/29
 add list="ru_ipv6" address=2a14:a400::/29
 add list="ru_ipv6" address=2a14:b480::/29
+add list="ru_ipv6" address=2a14:be80::/29
 add list="ru_ipv6" address=2a14:cf00::/29
 add list="ru_ipv6" address=2a14:db00::/29
 add list="ru_ipv6" address=2a14:e080::/29

@@ -211,6 +211,7 @@ add list="np_ipv4" address=141.229.128.0/23
 add list="np_ipv4" address=141.229.164.0/23
 add list="np_ipv4" address=141.229.236.0/23
 add list="np_ipv4" address=141.229.242.0/23
+add list="np_ipv4" address=141.229.244.0/23
 add list="np_ipv4" address=144.79.238.0/23
 add list="np_ipv4" address=150.107.106.0/23
 add list="np_ipv4" address=150.107.204.0/22

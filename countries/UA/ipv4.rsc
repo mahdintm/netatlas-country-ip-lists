@@ -1284,7 +1284,7 @@ add list="ua_ipv4" address=178.213.0.0/21
 add list="ua_ipv4" address=178.213.104.0/21
 add list="ua_ipv4" address=178.213.168.0/21
 add list="ua_ipv4" address=178.213.184.0/21
-add list="ua_ipv4" address=178.214.192.0/19
+add list="ua_ipv4" address=178.214.192.0/20
 add list="ua_ipv4" address=178.215.160.0/19
 add list="ua_ipv4" address=178.215.240.0/20
 add list="ua_ipv4" address=178.216.0.0/21

@@ -3369,7 +3369,7 @@ add list="it_ipv4" address=217.118.240.0/20
 add list="it_ipv4" address=217.133.0.0/16
 add list="it_ipv4" address=217.141.0.0/16
 add list="it_ipv4" address=217.146.192.0/20
-add list="it_ipv4" address=217.147.128.0/19
+add list="it_ipv4" address=217.147.144.0/20
 add list="it_ipv4" address=217.148.96.0/19
 add list="it_ipv4" address=217.149.80.0/20
 add list="it_ipv4" address=217.168.224.0/20

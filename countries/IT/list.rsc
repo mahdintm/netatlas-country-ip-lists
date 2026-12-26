@@ -3373,7 +3373,7 @@
 :do { add address=217.133.0.0/16 list=IT} on-error={}
 :do { add address=217.141.0.0/16 list=IT} on-error={}
 :do { add address=217.146.192.0/20 list=IT} on-error={}
-:do { add address=217.147.128.0/19 list=IT} on-error={}
+:do { add address=217.147.144.0/20 list=IT} on-error={}
 :do { add address=217.148.96.0/19 list=IT} on-error={}
 :do { add address=217.149.80.0/20 list=IT} on-error={}
 :do { add address=217.168.224.0/20 list=IT} on-error={}

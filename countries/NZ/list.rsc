@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/nz
 # Data: https://netatlas.negincloud.com/json_lists/nz.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1274 | IPv6 prefixes: 422
+# IPv4 prefixes: 1269 | IPv6 prefixes: 422
 /ip firewall address-list remove [/ip firewall address-list find list=NZ]
 /ip firewall address-list
 :do { add address=14.1.32.0/19 list=NZ} on-error={}
@@ -53,7 +53,6 @@
 :do { add address=45.113.8.0/22 list=NZ} on-error={}
 :do { add address=45.117.36.0/22 list=NZ} on-error={}
 :do { add address=45.118.188.0/22 list=NZ} on-error={}
-:do { add address=45.119.100.0/22 list=NZ} on-error={}
 :do { add address=45.120.116.0/22 list=NZ} on-error={}
 :do { add address=45.123.208.0/22 list=NZ} on-error={}
 :do { add address=45.125.168.0/22 list=NZ} on-error={}
@@ -94,7 +93,6 @@
 :do { add address=103.5.28.0/24 list=NZ} on-error={}
 :do { add address=103.5.71.0/24 list=NZ} on-error={}
 :do { add address=103.5.72.0/22 list=NZ} on-error={}
-:do { add address=103.5.80.0/22 list=NZ} on-error={}
 :do { add address=103.5.108.0/22 list=NZ} on-error={}
 :do { add address=103.5.156.0/22 list=NZ} on-error={}
 :do { add address=103.5.224.0/22 list=NZ} on-error={}
@@ -829,8 +827,6 @@
 :do { add address=202.14.167.0/24 list=NZ} on-error={}
 :do { add address=202.14.168.0/24 list=NZ} on-error={}
 :do { add address=202.14.216.0/23 list=NZ} on-error={}
-:do { add address=202.14.252.0/23 list=NZ} on-error={}
-:do { add address=202.14.254.0/24 list=NZ} on-error={}
 :do { add address=202.20.0.0/21 list=NZ} on-error={}
 :do { add address=202.20.32.0/19 list=NZ} on-error={}
 :do { add address=202.20.65.0/24 list=NZ} on-error={}
@@ -940,7 +936,6 @@
 :do { add address=202.36.181.0/24 list=NZ} on-error={}
 :do { add address=202.36.182.0/23 list=NZ} on-error={}
 :do { add address=202.36.185.0/24 list=NZ} on-error={}
-:do { add address=202.36.192.0/22 list=NZ} on-error={}
 :do { add address=202.36.197.0/24 list=NZ} on-error={}
 :do { add address=202.36.199.0/24 list=NZ} on-error={}
 :do { add address=202.36.202.0/24 list=NZ} on-error={}

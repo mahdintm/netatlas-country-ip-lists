@@ -469,7 +469,6 @@ add list="pk_ipv4" address=110.232.188.0/22
 add list="pk_ipv4" address=111.68.96.0/20
 add list="pk_ipv4" address=111.88.0.0/18
 add list="pk_ipv4" address=111.88.64.0/21
-add list="pk_ipv4" address=111.88.72.0/23
 add list="pk_ipv4" address=111.88.75.0/24
 add list="pk_ipv4" address=111.88.76.0/23
 add list="pk_ipv4" address=111.88.79.0/24

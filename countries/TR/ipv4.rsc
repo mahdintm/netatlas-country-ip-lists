@@ -644,6 +644,7 @@ add list="tr_ipv4" address=147.78.68.0/22
 add list="tr_ipv4" address=149.0.0.0/16
 add list="tr_ipv4" address=149.3.171.0/24
 add list="tr_ipv4" address=149.140.0.0/16
+add list="tr_ipv4" address=149.245.228.0/23
 add list="tr_ipv4" address=151.135.0.0/16
 add list="tr_ipv4" address=151.237.237.0/24
 add list="tr_ipv4" address=151.250.0.0/16

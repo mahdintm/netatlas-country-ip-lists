@@ -264,6 +264,7 @@ add list="ar_ipv6" address=2803:1220::/32
 add list="ar_ipv6" address=2803:1230::/32
 add list="ar_ipv6" address=2803:1250::/32
 add list="ar_ipv6" address=2803:1290::/32
+add list="ar_ipv6" address=2803:12b0::/32
 add list="ar_ipv6" address=2803:12e0::/32
 add list="ar_ipv6" address=2803:13a0::/32
 add list="ar_ipv6" address=2803:13c0::/32

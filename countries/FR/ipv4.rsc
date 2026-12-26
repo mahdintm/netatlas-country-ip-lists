@@ -761,7 +761,6 @@ add list="fr_ipv4" address=85.208.216.0/22
 add list="fr_ipv4" address=85.209.43.0/24
 add list="fr_ipv4" address=85.209.224.0/22
 add list="fr_ipv4" address=85.222.200.0/21
-add list="fr_ipv4" address=85.237.96.0/19
 add list="fr_ipv4" address=85.255.84.0/22
 add list="fr_ipv4" address=86.63.224.0/19
 add list="fr_ipv4" address=86.64.0.0/12
@@ -4176,7 +4175,6 @@ add list="fr_ipv4" address=217.112.224.0/20
 add list="fr_ipv4" address=217.113.192.0/20
 add list="fr_ipv4" address=217.114.200.0/21
 add list="fr_ipv4" address=217.115.160.0/20
-add list="fr_ipv4" address=217.118.224.0/20
 add list="fr_ipv4" address=217.119.141.0/24
 add list="fr_ipv4" address=217.119.176.0/20
 add list="fr_ipv4" address=217.128.0.0/16

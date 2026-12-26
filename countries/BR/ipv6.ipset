@@ -558,6 +558,7 @@ add br_ipv6 2801:81:280::/48 -exist
 add br_ipv6 2801:81:290::/48 -exist
 add br_ipv6 2801:81:2a0::/48 -exist
 add br_ipv6 2801:81:2b0::/48 -exist
+add br_ipv6 2801:81:2c0::/48 -exist
 add br_ipv6 2801:82::/32 -exist
 add br_ipv6 2801:84::/32 -exist
 add br_ipv6 2801:86::/32 -exist
@@ -8457,6 +8458,7 @@ add br_ipv6 2804:938c::/32 -exist
 add br_ipv6 2804:9390::/32 -exist
 add br_ipv6 2804:9394::/32 -exist
 add br_ipv6 2804:9398::/32 -exist
+add br_ipv6 2804:939c::/32 -exist
 add br_ipv6 2804:93a0::/32 -exist
 add br_ipv6 2804:93a4::/32 -exist
 add br_ipv6 2804:93b0::/32 -exist
@@ -8973,5 +8975,7 @@ add br_ipv6 2804:9bb0::/32 -exist
 add br_ipv6 2804:9bb4::/32 -exist
 add br_ipv6 2804:9bb8::/32 -exist
 add br_ipv6 2804:9bbc::/32 -exist
+add br_ipv6 2804:9bc0::/32 -exist
+add br_ipv6 2804:9bc4::/32 -exist
 add br_ipv6 2a00:aee0::/29 -exist
 add br_ipv6 2a06:b700::/29 -exist

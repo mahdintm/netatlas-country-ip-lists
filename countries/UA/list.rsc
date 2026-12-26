@@ -1288,7 +1288,7 @@
 :do { add address=178.213.104.0/21 list=UA} on-error={}
 :do { add address=178.213.168.0/21 list=UA} on-error={}
 :do { add address=178.213.184.0/21 list=UA} on-error={}
-:do { add address=178.214.192.0/19 list=UA} on-error={}
+:do { add address=178.214.192.0/20 list=UA} on-error={}
 :do { add address=178.215.160.0/19 list=UA} on-error={}
 :do { add address=178.215.240.0/20 list=UA} on-error={}
 :do { add address=178.216.0.0/21 list=UA} on-error={}

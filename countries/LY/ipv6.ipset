@@ -10,6 +10,7 @@ add ly_ipv6 2c0f:1f40::/32 -exist
 add ly_ipv6 2c0f:3200::/32 -exist
 add ly_ipv6 2c0f:3bc0::/32 -exist
 add ly_ipv6 2c0f:54c0::/32 -exist
+add ly_ipv6 2c0f:6120::/32 -exist
 add ly_ipv6 2c0f:6a40::/32 -exist
 add ly_ipv6 2c0f:6d80::/32 -exist
 add ly_ipv6 2c0f:6e40::/32 -exist

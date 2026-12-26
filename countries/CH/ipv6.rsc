@@ -43,6 +43,7 @@ add list="ch_ipv6" address=2001:678:fbc::/48
 add list="ch_ipv6" address=2001:678:12a4::/48
 add list="ch_ipv6" address=2001:678:13ac::/48
 add list="ch_ipv6" address=2001:678:1420::/48
+add list="ch_ipv6" address=2001:678:14b4::/48
 add list="ch_ipv6" address=2001:67c:8::/48
 add list="ch_ipv6" address=2001:67c:88::/48
 add list="ch_ipv6" address=2001:67c:94::/48

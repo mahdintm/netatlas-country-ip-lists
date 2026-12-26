@@ -43,6 +43,7 @@ add list="de_ipv4" address=2.152.74.0/24
 add list="de_ipv4" address=2.152.79.0/24
 add list="de_ipv4" address=2.152.94.0/23
 add list="de_ipv4" address=2.152.100.0/22
+add list="de_ipv4" address=2.152.188.0/22
 add list="de_ipv4" address=2.160.0.0/12
 add list="de_ipv4" address=2.200.0.0/13
 add list="de_ipv4" address=2.208.0.0/13
@@ -3326,6 +3327,7 @@ add list="de_ipv4" address=159.154.0.0/16
 add list="de_ipv4" address=159.195.0.0/16
 add list="de_ipv4" address=159.200.202.0/24
 add list="de_ipv4" address=159.200.228.0/22
+add list="de_ipv4" address=159.200.252.0/24
 add list="de_ipv4" address=159.253.112.0/21
 add list="de_ipv4" address=159.253.192.0/20
 add list="de_ipv4" address=159.255.168.0/21

@@ -7,6 +7,7 @@ add list="np_ipv6" address=2001:def:8000::/47
 add list="np_ipv6" address=2001:df0:8b::/48
 add list="np_ipv6" address=2001:df0:274::/46
 add list="np_ipv6" address=2001:df0:900::/48
+add list="np_ipv6" address=2001:df0:e20::/48
 add list="np_ipv6" address=2001:df0:4380::/48
 add list="np_ipv6" address=2001:df0:6240::/48
 add list="np_ipv6" address=2001:df0:7dc0::/48

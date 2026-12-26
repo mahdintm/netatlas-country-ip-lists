@@ -7771,7 +7771,6 @@ add list="gb_ipv4" address=212.46.150.0/23
 add list="gb_ipv4" address=212.46.152.0/22
 add list="gb_ipv4" address=212.46.156.0/23
 add list="gb_ipv4" address=212.46.158.0/24
-add list="gb_ipv4" address=212.47.34.0/24
 add list="gb_ipv4" address=212.47.42.0/23
 add list="gb_ipv4" address=212.47.52.0/24
 add list="gb_ipv4" address=212.47.80.0/23

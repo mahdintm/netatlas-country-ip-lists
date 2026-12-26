@@ -7770,7 +7770,6 @@ add gb_ipv4 212.46.150.0/23 -exist
 add gb_ipv4 212.46.152.0/22 -exist
 add gb_ipv4 212.46.156.0/23 -exist
 add gb_ipv4 212.46.158.0/24 -exist
-add gb_ipv4 212.47.34.0/24 -exist
 add gb_ipv4 212.47.42.0/23 -exist
 add gb_ipv4 212.47.52.0/24 -exist
 add gb_ipv4 212.47.80.0/23 -exist

@@ -329,7 +329,7 @@ add gb_ipv6 2405:8c0::/32 -exist
 add gb_ipv6 2405:fb80::/32 -exist
 add gb_ipv6 2406:740::/32 -exist
 add gb_ipv6 2407:1880::/32 -exist
-add gb_ipv6 2602:f73a::/36 -exist
+add gb_ipv6 2602:f73a::/40 -exist
 add gb_ipv6 2602:f753::/36 -exist
 add gb_ipv6 2605:8940::/32 -exist
 add gb_ipv6 2620:0:300::/48 -exist
@@ -2001,7 +2001,6 @@ add gb_ipv6 2a14:6680::/32 -exist
 add gb_ipv6 2a14:67c0::/29 -exist
 add gb_ipv6 2a14:6cc0::/29 -exist
 add gb_ipv6 2a14:7140::/29 -exist
-add gb_ipv6 2a14:75c0::/29 -exist
 add gb_ipv6 2a14:7640::/29 -exist
 add gb_ipv6 2a14:7980::/29 -exist
 add gb_ipv6 2a14:8580::/29 -exist

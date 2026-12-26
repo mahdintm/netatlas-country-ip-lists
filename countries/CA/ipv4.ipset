@@ -3849,6 +3849,7 @@ add ca_ipv4 198.163.40.0/21 -exist
 add ca_ipv4 198.163.48.0/20 -exist
 add ca_ipv4 198.163.64.0/21 -exist
 add ca_ipv4 198.163.72.0/23 -exist
+add ca_ipv4 198.163.74.0/24 -exist
 add ca_ipv4 198.163.76.0/22 -exist
 add ca_ipv4 198.163.80.0/21 -exist
 add ca_ipv4 198.163.88.0/22 -exist

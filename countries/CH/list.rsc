@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ch
 # Data: https://netatlas.negincloud.com/json_lists/ch.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 2698 | IPv6 prefixes: 876
+# IPv4 prefixes: 2698 | IPv6 prefixes: 877
 /ip firewall address-list remove [/ip firewall address-list find list=CH]
 /ip firewall address-list
 :do { add address=2.56.40.0/22 list=CH} on-error={}
@@ -2747,6 +2747,7 @@
 :do { add address=2001:678:12a4::/48 list=CH} on-error={}
 :do { add address=2001:678:13ac::/48 list=CH} on-error={}
 :do { add address=2001:678:1420::/48 list=CH} on-error={}
+:do { add address=2001:678:14b4::/48 list=CH} on-error={}
 :do { add address=2001:67c:8::/48 list=CH} on-error={}
 :do { add address=2001:67c:88::/48 list=CH} on-error={}
 :do { add address=2001:67c:94::/48 list=CH} on-error={}

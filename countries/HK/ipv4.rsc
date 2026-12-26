@@ -1990,7 +1990,7 @@ add list="hk_ipv4" address=159.200.72.0/21
 add list="hk_ipv4" address=159.200.204.0/24
 add list="hk_ipv4" address=159.200.222.0/23
 add list="hk_ipv4" address=159.200.224.0/22
-add list="hk_ipv4" address=159.200.252.0/23
+add list="hk_ipv4" address=159.200.253.0/24
 add list="hk_ipv4" address=159.200.255.0/24
 add list="hk_ipv4" address=160.19.48.0/22
 add list="hk_ipv4" address=160.20.52.0/22

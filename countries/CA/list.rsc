@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ca
 # Data: https://netatlas.negincloud.com/json_lists/ca.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 6449 | IPv6 prefixes: 1158
+# IPv4 prefixes: 6450 | IPv6 prefixes: 1158
 /ip firewall address-list remove [/ip firewall address-list find list=CA]
 /ip firewall address-list
 :do { add address=2.59.21.0/24 list=CA} on-error={}
@@ -3854,6 +3854,7 @@
 :do { add address=198.163.48.0/20 list=CA} on-error={}
 :do { add address=198.163.64.0/21 list=CA} on-error={}
 :do { add address=198.163.72.0/23 list=CA} on-error={}
+:do { add address=198.163.74.0/24 list=CA} on-error={}
 :do { add address=198.163.76.0/22 list=CA} on-error={}
 :do { add address=198.163.80.0/21 list=CA} on-error={}
 :do { add address=198.163.88.0/22 list=CA} on-error={}

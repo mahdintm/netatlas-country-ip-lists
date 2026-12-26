@@ -13,6 +13,7 @@ add list="ly_ipv4" address=102.38.0.0/19
 add list="ly_ipv4" address=102.68.128.0/21
 add list="ly_ipv4" address=102.69.0.0/17
 add list="ly_ipv4" address=102.164.96.0/21
+add list="ly_ipv4" address=102.200.76.0/22
 add list="ly_ipv4" address=102.201.0.0/22
 add list="ly_ipv4" address=102.201.44.0/22
 add list="ly_ipv4" address=102.201.116.0/22

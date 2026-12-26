@@ -468,7 +468,6 @@ add pk_ipv4 110.232.188.0/22 -exist
 add pk_ipv4 111.68.96.0/20 -exist
 add pk_ipv4 111.88.0.0/18 -exist
 add pk_ipv4 111.88.64.0/21 -exist
-add pk_ipv4 111.88.72.0/23 -exist
 add pk_ipv4 111.88.75.0/24 -exist
 add pk_ipv4 111.88.76.0/23 -exist
 add pk_ipv4 111.88.79.0/24 -exist

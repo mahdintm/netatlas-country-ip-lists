@@ -1994,7 +1994,7 @@
 :do { add address=159.200.204.0/24 list=HK} on-error={}
 :do { add address=159.200.222.0/23 list=HK} on-error={}
 :do { add address=159.200.224.0/22 list=HK} on-error={}
-:do { add address=159.200.252.0/23 list=HK} on-error={}
+:do { add address=159.200.253.0/24 list=HK} on-error={}
 :do { add address=159.200.255.0/24 list=HK} on-error={}
 :do { add address=160.19.48.0/22 list=HK} on-error={}
 :do { add address=160.20.52.0/22 list=HK} on-error={}

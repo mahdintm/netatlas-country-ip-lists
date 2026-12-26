@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/no
 # Data: https://netatlas.negincloud.com/json_lists/no.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1271 | IPv6 prefixes: 461
+# IPv4 prefixes: 1271 | IPv6 prefixes: 459
 /ip firewall address-list remove [/ip firewall address-list find list=NO]
 /ip firewall address-list
 :do { add address=2.58.24.0/22 list=NO} on-error={}
@@ -1529,7 +1529,6 @@
 :do { add address=2a03:4200::/30 list=NO} on-error={}
 :do { add address=2a03:43c0::/32 list=NO} on-error={}
 :do { add address=2a03:5580::/29 list=NO} on-error={}
-:do { add address=2a03:6240::/32 list=NO} on-error={}
 :do { add address=2a03:6780::/32 list=NO} on-error={}
 :do { add address=2a03:7360::/29 list=NO} on-error={}
 :do { add address=2a03:7c40::/32 list=NO} on-error={}
@@ -1618,7 +1617,6 @@
 :do { add address=2a07:4000::/29 list=NO} on-error={}
 :do { add address=2a07:4700::/29 list=NO} on-error={}
 :do { add address=2a07:5280::/29 list=NO} on-error={}
-:do { add address=2a07:5b80::/29 list=NO} on-error={}
 :do { add address=2a07:6140::/29 list=NO} on-error={}
 :do { add address=2a07:7d80::/29 list=NO} on-error={}
 :do { add address=2a07:8c00::/32 list=NO} on-error={}

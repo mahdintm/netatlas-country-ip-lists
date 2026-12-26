@@ -628,6 +628,7 @@ add co_ipv6 2803:a0b0::/32 -exist
 add co_ipv6 2803:a130::/32 -exist
 add co_ipv6 2803:a140::/32 -exist
 add co_ipv6 2803:a190::/32 -exist
+add co_ipv6 2803:a2b0::/32 -exist
 add co_ipv6 2803:a390::/32 -exist
 add co_ipv6 2803:a450::/32 -exist
 add co_ipv6 2803:a530::/32 -exist

@@ -283,6 +283,7 @@ add list="se_ipv4" address=80.92.128.0/20
 add list="se_ipv4" address=80.94.208.0/20
 add list="se_ipv4" address=80.170.0.0/16
 add list="se_ipv4" address=80.216.0.0/15
+add list="se_ipv4" address=80.224.224.0/22
 add list="se_ipv4" address=80.225.0.0/16
 add list="se_ipv4" address=80.239.128.0/17
 add list="se_ipv4" address=80.244.9.0/24

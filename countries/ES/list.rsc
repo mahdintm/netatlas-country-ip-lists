@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/es
 # Data: https://netatlas.negincloud.com/json_lists/es.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3445 | IPv6 prefixes: 884
+# IPv4 prefixes: 3444 | IPv6 prefixes: 884
 /ip firewall address-list remove [/ip firewall address-list find list=ES]
 /ip firewall address-list
 :do { add address=2.56.64.0/22 list=ES} on-error={}
@@ -34,7 +34,6 @@
 :do { add address=2.152.112.0/20 list=ES} on-error={}
 :do { add address=2.152.160.0/20 list=ES} on-error={}
 :do { add address=2.152.182.0/23 list=ES} on-error={}
-:do { add address=2.152.188.0/22 list=ES} on-error={}
 :do { add address=2.152.192.0/21 list=ES} on-error={}
 :do { add address=2.152.204.0/22 list=ES} on-error={}
 :do { add address=2.152.208.0/24 list=ES} on-error={}
@@ -612,7 +611,7 @@
 :do { add address=80.224.192.0/20 list=ES} on-error={}
 :do { add address=80.224.208.0/21 list=ES} on-error={}
 :do { add address=80.224.220.0/22 list=ES} on-error={}
-:do { add address=80.224.224.0/21 list=ES} on-error={}
+:do { add address=80.224.228.0/22 list=ES} on-error={}
 :do { add address=80.224.232.0/22 list=ES} on-error={}
 :do { add address=80.224.239.0/24 list=ES} on-error={}
 :do { add address=80.224.240.0/21 list=ES} on-error={}

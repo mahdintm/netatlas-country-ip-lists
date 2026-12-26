@@ -2227,7 +2227,7 @@
 :do { add address=2602:f3bc::/40 list=SG} on-error={}
 :do { add address=2602:f402::/40 list=SG} on-error={}
 :do { add address=2602:f548::/40 list=SG} on-error={}
-:do { add address=2602:f741::/36 list=SG} on-error={}
+:do { add address=2602:f741::/40 list=SG} on-error={}
 :do { add address=2602:f74f::/36 list=SG} on-error={}
 :do { add address=2602:f7b3::/40 list=SG} on-error={}
 :do { add address=2602:f832::/40 list=SG} on-error={}

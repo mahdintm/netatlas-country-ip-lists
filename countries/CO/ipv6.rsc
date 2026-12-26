@@ -629,6 +629,7 @@ add list="co_ipv6" address=2803:a0b0::/32
 add list="co_ipv6" address=2803:a130::/32
 add list="co_ipv6" address=2803:a140::/32
 add list="co_ipv6" address=2803:a190::/32
+add list="co_ipv6" address=2803:a2b0::/32
 add list="co_ipv6" address=2803:a390::/32
 add list="co_ipv6" address=2803:a450::/32
 add list="co_ipv6" address=2803:a530::/32

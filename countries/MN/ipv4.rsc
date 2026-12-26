@@ -120,7 +120,7 @@ add list="mn_ipv4" address=202.131.0.0/21
 add list="mn_ipv4" address=202.131.224.0/19
 add list="mn_ipv4" address=202.133.76.0/23
 add list="mn_ipv4" address=202.170.64.0/21
-add list="mn_ipv4" address=202.170.72.0/23
+add list="mn_ipv4" address=202.170.72.0/24
 add list="mn_ipv4" address=202.170.76.0/22
 add list="mn_ipv4" address=202.179.0.0/19
 add list="mn_ipv4" address=202.180.216.0/21

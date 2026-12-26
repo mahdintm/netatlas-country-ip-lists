@@ -18,6 +18,8 @@ add list="vn_ipv6" address=2001:df0:29c::/48
 add list="vn_ipv6" address=2001:df0:2e8::/48
 add list="vn_ipv6" address=2001:df0:7e0::/48
 add list="vn_ipv6" address=2001:df0:8e0::/48
+add list="vn_ipv6" address=2001:df0:ea0::/48
+add list="vn_ipv6" address=2001:df0:ee0::/48
 add list="vn_ipv6" address=2001:df0:1380::/48
 add list="vn_ipv6" address=2001:df0:17c0::/48
 add list="vn_ipv6" address=2001:df0:1a40::/48

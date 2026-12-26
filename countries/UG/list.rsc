@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ug
 # Data: https://netatlas.negincloud.com/json_lists/ug.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 110 | IPv6 prefixes: 38
+# IPv4 prefixes: 111 | IPv6 prefixes: 39
 /ip firewall address-list remove [/ip firewall address-list find list=UG]
 /ip firewall address-list
 :do { add address=41.75.160.0/19 list=UG} on-error={}
@@ -27,6 +27,7 @@
 :do { add address=102.134.140.0/22 list=UG} on-error={}
 :do { add address=102.134.144.0/21 list=UG} on-error={}
 :do { add address=102.164.120.0/24 list=UG} on-error={}
+:do { add address=102.200.80.0/22 list=UG} on-error={}
 :do { add address=102.200.127.0/24 list=UG} on-error={}
 :do { add address=102.201.60.0/22 list=UG} on-error={}
 :do { add address=102.201.172.0/22 list=UG} on-error={}
@@ -130,6 +131,7 @@
 :do { add address=2001:43ff:2800::/48 list=UG} on-error={}
 :do { add address=2c0f:3a0::/32 list=UG} on-error={}
 :do { add address=2c0f:1dc0::/32 list=UG} on-error={}
+:do { add address=2c0f:2120::/32 list=UG} on-error={}
 :do { add address=2c0f:3d00::/32 list=UG} on-error={}
 :do { add address=2c0f:4540::/32 list=UG} on-error={}
 :do { add address=2c0f:4b00::/32 list=UG} on-error={}

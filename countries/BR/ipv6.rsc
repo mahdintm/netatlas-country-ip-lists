@@ -559,6 +559,7 @@ add list="br_ipv6" address=2801:81:280::/48
 add list="br_ipv6" address=2801:81:290::/48
 add list="br_ipv6" address=2801:81:2a0::/48
 add list="br_ipv6" address=2801:81:2b0::/48
+add list="br_ipv6" address=2801:81:2c0::/48
 add list="br_ipv6" address=2801:82::/32
 add list="br_ipv6" address=2801:84::/32
 add list="br_ipv6" address=2801:86::/32
@@ -8458,6 +8459,7 @@ add list="br_ipv6" address=2804:938c::/32
 add list="br_ipv6" address=2804:9390::/32
 add list="br_ipv6" address=2804:9394::/32
 add list="br_ipv6" address=2804:9398::/32
+add list="br_ipv6" address=2804:939c::/32
 add list="br_ipv6" address=2804:93a0::/32
 add list="br_ipv6" address=2804:93a4::/32
 add list="br_ipv6" address=2804:93b0::/32
@@ -8974,5 +8976,7 @@ add list="br_ipv6" address=2804:9bb0::/32
 add list="br_ipv6" address=2804:9bb4::/32
 add list="br_ipv6" address=2804:9bb8::/32
 add list="br_ipv6" address=2804:9bbc::/32
+add list="br_ipv6" address=2804:9bc0::/32
+add list="br_ipv6" address=2804:9bc4::/32
 add list="br_ipv6" address=2a00:aee0::/29
 add list="br_ipv6" address=2a06:b700::/29

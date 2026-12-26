@@ -11,6 +11,7 @@ add list="ly_ipv6" address=2c0f:1f40::/32
 add list="ly_ipv6" address=2c0f:3200::/32
 add list="ly_ipv6" address=2c0f:3bc0::/32
 add list="ly_ipv6" address=2c0f:54c0::/32
+add list="ly_ipv6" address=2c0f:6120::/32
 add list="ly_ipv6" address=2c0f:6a40::/32
 add list="ly_ipv6" address=2c0f:6d80::/32
 add list="ly_ipv6" address=2c0f:6e40::/32

@@ -1017,7 +1017,6 @@ add list="au_ipv6" address=2401:b820::/32
 add list="au_ipv6" address=2401:b880::/32
 add list="au_ipv6" address=2401:bc20::/32
 add list="au_ipv6" address=2401:c0e0::/32
-add list="au_ipv6" address=2401:c1c0::/32
 add list="au_ipv6" address=2401:c240::/32
 add list="au_ipv6" address=2401:c2c0::/32
 add list="au_ipv6" address=2401:c2e0::/32
@@ -1387,7 +1386,6 @@ add list="au_ipv6" address=2404:d600::/32
 add list="au_ipv6" address=2404:d700::/32
 add list="au_ipv6" address=2404:d980::/32
 add list="au_ipv6" address=2404:da00::/32
-add list="au_ipv6" address=2404:dd00::/32
 add list="au_ipv6" address=2404:de00::/32
 add list="au_ipv6" address=2404:e440::/32
 add list="au_ipv6" address=2404:ea00::/32

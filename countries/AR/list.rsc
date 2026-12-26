@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ar
 # Data: https://netatlas.negincloud.com/json_lists/ar.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1605 | IPv6 prefixes: 1163
+# IPv4 prefixes: 1605 | IPv6 prefixes: 1164
 /ip firewall address-list remove [/ip firewall address-list find list=AR]
 /ip firewall address-list
 :do { add address=24.152.57.0/24 list=AR} on-error={}
@@ -1875,6 +1875,7 @@
 :do { add address=2803:1230::/32 list=AR} on-error={}
 :do { add address=2803:1250::/32 list=AR} on-error={}
 :do { add address=2803:1290::/32 list=AR} on-error={}
+:do { add address=2803:12b0::/32 list=AR} on-error={}
 :do { add address=2803:12e0::/32 list=AR} on-error={}
 :do { add address=2803:13a0::/32 list=AR} on-error={}
 :do { add address=2803:13c0::/32 list=AR} on-error={}

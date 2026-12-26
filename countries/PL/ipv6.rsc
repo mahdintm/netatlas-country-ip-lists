@@ -88,6 +88,7 @@ add list="pl_ipv6" address=2001:678:12b4::/48
 add list="pl_ipv6" address=2001:678:12e4::/48
 add list="pl_ipv6" address=2001:678:1408::/48
 add list="pl_ipv6" address=2001:678:1440::/48
+add list="pl_ipv6" address=2001:678:14b0::/48
 add list="pl_ipv6" address=2001:67c:c::/48
 add list="pl_ipv6" address=2001:67c:60::/48
 add list="pl_ipv6" address=2001:67c:104::/48
@@ -933,7 +934,6 @@ add list="pl_ipv6" address=2a11:7cc0::/29
 add list="pl_ipv6" address=2a11:9940::/32
 add list="pl_ipv6" address=2a11:bc00::/29
 add list="pl_ipv6" address=2a11:f1c0::/29
-add list="pl_ipv6" address=2a11:ff00::/29
 add list="pl_ipv6" address=2a12:740::/29
 add list="pl_ipv6" address=2a12:1280::/29
 add list="pl_ipv6" address=2a12:1e40::/29

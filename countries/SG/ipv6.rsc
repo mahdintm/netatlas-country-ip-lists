@@ -454,7 +454,7 @@ add list="sg_ipv6" address=2602:f2cd::/40
 add list="sg_ipv6" address=2602:f3bc::/40
 add list="sg_ipv6" address=2602:f402::/40
 add list="sg_ipv6" address=2602:f548::/40
-add list="sg_ipv6" address=2602:f741::/36
+add list="sg_ipv6" address=2602:f741::/40
 add list="sg_ipv6" address=2602:f74f::/36
 add list="sg_ipv6" address=2602:f7b3::/40
 add list="sg_ipv6" address=2602:f832::/40

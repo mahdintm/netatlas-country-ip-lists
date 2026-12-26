@@ -252,7 +252,6 @@ add list="no_ipv6" address=2a03:3260::/32
 add list="no_ipv6" address=2a03:4200::/30
 add list="no_ipv6" address=2a03:43c0::/32
 add list="no_ipv6" address=2a03:5580::/29
-add list="no_ipv6" address=2a03:6240::/32
 add list="no_ipv6" address=2a03:6780::/32
 add list="no_ipv6" address=2a03:7360::/29
 add list="no_ipv6" address=2a03:7c40::/32
@@ -341,7 +340,6 @@ add list="no_ipv6" address=2a07:3880::/29
 add list="no_ipv6" address=2a07:4000::/29
 add list="no_ipv6" address=2a07:4700::/29
 add list="no_ipv6" address=2a07:5280::/29
-add list="no_ipv6" address=2a07:5b80::/29
 add list="no_ipv6" address=2a07:6140::/29
 add list="no_ipv6" address=2a07:7d80::/29
 add list="no_ipv6" address=2a07:8c00::/32

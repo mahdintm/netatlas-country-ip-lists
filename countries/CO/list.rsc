@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/co
 # Data: https://netatlas.negincloud.com/json_lists/co.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 525 | IPv6 prefixes: 766
+# IPv4 prefixes: 525 | IPv6 prefixes: 767
 /ip firewall address-list remove [/ip firewall address-list find list=CO]
 /ip firewall address-list
 :do { add address=2.152.8.0/21 list=CO} on-error={}
@@ -1160,6 +1160,7 @@
 :do { add address=2803:a130::/32 list=CO} on-error={}
 :do { add address=2803:a140::/32 list=CO} on-error={}
 :do { add address=2803:a190::/32 list=CO} on-error={}
+:do { add address=2803:a2b0::/32 list=CO} on-error={}
 :do { add address=2803:a390::/32 list=CO} on-error={}
 :do { add address=2803:a450::/32 list=CO} on-error={}
 :do { add address=2803:a530::/32 list=CO} on-error={}

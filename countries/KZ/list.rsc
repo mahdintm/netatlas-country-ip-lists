@@ -131,7 +131,7 @@
 :do { add address=83.97.77.0/24 list=KZ} on-error={}
 :do { add address=83.136.220.0/24 list=KZ} on-error={}
 :do { add address=83.141.96.0/20 list=KZ} on-error={}
-:do { add address=84.38.1.0/24 list=KZ} on-error={}
+:do { add address=84.38.0.0/23 list=KZ} on-error={}
 :do { add address=84.38.4.0/23 list=KZ} on-error={}
 :do { add address=84.240.192.0/18 list=KZ} on-error={}
 :do { add address=84.252.156.0/22 list=KZ} on-error={}

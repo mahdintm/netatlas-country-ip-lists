@@ -51,6 +51,7 @@ add list="pe_ipv6" address=2803:1c50::/32
 add list="pe_ipv6" address=2803:1cd0::/32
 add list="pe_ipv6" address=2803:1d30::/32
 add list="pe_ipv6" address=2803:1ed0::/32
+add list="pe_ipv6" address=2803:22b0::/32
 add list="pe_ipv6" address=2803:2390::/32
 add list="pe_ipv6" address=2803:2480::/32
 add list="pe_ipv6" address=2803:24a0::/32
@@ -107,6 +108,7 @@ add list="pe_ipv6" address=2803:5d90::/32
 add list="pe_ipv6" address=2803:5f90::/32
 add list="pe_ipv6" address=2803:6030::/32
 add list="pe_ipv6" address=2803:61d0::/32
+add list="pe_ipv6" address=2803:62b0::/32
 add list="pe_ipv6" address=2803:63e0::/32
 add list="pe_ipv6" address=2803:64e0::/32
 add list="pe_ipv6" address=2803:6500::/32
@@ -203,6 +205,7 @@ add list="pe_ipv6" address=2803:ddc0::/32
 add list="pe_ipv6" address=2803:de30::/32
 add list="pe_ipv6" address=2803:e020::/32
 add list="pe_ipv6" address=2803:e0d0::/32
+add list="pe_ipv6" address=2803:e2b0::/32
 add list="pe_ipv6" address=2803:e390::/32
 add list="pe_ipv6" address=2803:e430::/32
 add list="pe_ipv6" address=2803:e4d0::/32
