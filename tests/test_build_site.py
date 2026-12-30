@@ -33,14 +33,18 @@ class BuildSiteTests(unittest.TestCase):
         self.routeros = 'countries/CI/list.rsc'
         (self.root / self.routeros).write_text('# Combined RouterOS fixture\n', encoding='utf-8')
         self.files = {filename: f'countries/CI/{filename}' for filename in downloads}
-        manifest = {'countries': {'CI': {
+        self.country = {
             'name': "Côte d'Ivoire",
             'source': 'https://netatlas.negincloud.com/downloads/ci',
             'ipv4': len(prefixes['ipv4']),
             'ipv6': len(prefixes['ipv6']),
             'files': self.files,
             'routeros': self.routeros,
-        }}}
+        }
+        self.write_manifest()
+
+    def write_manifest(self):
+        manifest = {'countries': {'CI': self.country}}
         (self.root / 'countries/index.json').write_text(
             json.dumps(manifest, ensure_ascii=False), encoding='utf-8'
         )
@@ -61,6 +65,53 @@ class BuildSiteTests(unittest.TestCase):
         for path in (*self.files.values(), self.routeros):
             with self.subTest(path=path):
                 self.assertEqual((self.output / path).read_bytes(), (self.root / path).read_bytes())
+
+    def test_build_rejects_omitted_download_from_manifest(self):
+        missing = self.files.pop('ipv6.cidr')
+        (self.root / missing).unlink()
+        self.write_manifest()
+
+        with self.assertRaisesRegex(ValueError, r'CI: missing manifest download ipv6\.cidr'):
+            build(self.root, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_build_rejects_noncanonical_download_path(self):
+        self.files['ipv6.cidr'] = self.files['ipv4.cidr']
+        self.write_manifest()
+
+        with self.assertRaisesRegex(ValueError, r'CI: unexpected path for ipv6\.cidr'):
+            build(self.root, self.output)
+
+    def test_build_rejects_noncanonical_routeros_path(self):
+        self.country['routeros'] = self.files['ipv4.rsc']
+        self.write_manifest()
+
+        with self.assertRaisesRegex(ValueError, 'CI: unexpected combined RouterOS path'):
+            build(self.root, self.output)
+
+    def test_build_rejects_missing_files_mapping(self):
+        del self.country['files']
+        self.write_manifest()
+
+        with self.assertRaisesRegex(ValueError, 'CI: missing or invalid manifest files mapping'):
+            build(self.root, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_build_rejects_missing_routeros_mapping(self):
+        del self.country['routeros']
+        self.write_manifest()
+
+        with self.assertRaisesRegex(ValueError, r'CI: missing manifest download list\.rsc \(routeros\)'):
+            build(self.root, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_build_rejects_unsupported_download_from_manifest(self):
+        self.files['extra.txt'] = 'site/style.css'
+        self.write_manifest()
+
+        with self.assertRaisesRegex(ValueError, r'CI: unsupported manifest downloads: extra\.txt'):
+            build(self.root, self.output)
+        self.assertFalse(self.output.exists())
 
     def test_build_reports_missing_combined_routeros_download(self):
         (self.root / self.routeros).unlink()
