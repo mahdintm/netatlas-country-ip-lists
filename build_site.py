@@ -7,10 +7,32 @@ from pathlib import Path
 import shutil
 
 URL = 'https://mahdintm.github.io/netatlas-country-ip-lists/'
+DOWNLOAD_FILENAMES = ('country.json',) + tuple(
+    f'{family}.{extension}'
+    for family in ('ipv4', 'ipv6')
+    for extension in ('cidr', 'rsc', 'conf', 'nft', 'ipset')
+)
+
+
+def validate_downloads(root, code, data):
+    # The client constructs these canonical URLs when a format is selected.
+    files = data['files']
+    for filename in DOWNLOAD_FILENAMES:
+        if filename not in files:
+            raise ValueError(f'{code}: missing manifest download {filename}')
+        if files[filename] != f'countries/{code}/{filename}':
+            raise ValueError(f'{code}: unexpected path for {filename}')
+    if data['routeros'] != f'countries/{code}/list.rsc':
+        raise ValueError(f'{code}: unexpected combined RouterOS path')
+    for path in (*files.values(), data['routeros']):
+        if not (root / path).is_file():
+            raise ValueError(f'Missing download: {path}')
 
 
 def build(root, output):
     countries = json.loads((root / 'countries/index.json').read_text(encoding='utf-8'))['countries']
+    for code, data in countries.items():
+        validate_downloads(root, code, data)
     output.mkdir(parents=True, exist_ok=True)
     shutil.copytree(root / 'countries', output / 'countries', dirs_exist_ok=True)
     rows = []
@@ -19,9 +41,6 @@ def build(root, output):
         name_attr = html.escape(data['name'], quote=True)
         source = html.escape(data['source'], quote=True)
         default_path = html.escape(data['files']['ipv4.cidr'], quote=True)
-        for path in (*data['files'].values(), data['routeros']):
-            if not (root / path).is_file():
-                raise ValueError(f'Missing download: {path}')
         rows.append(
             f'<tr role="row" data-code="{code}" data-name="{name_attr}">'
             f'<th scope="row" role="rowheader" class="country"><span class="country-code">{code}</span>'
@@ -51,3 +70,4 @@ if __name__ == '__main__':
     p.add_argument('--output', type=Path, default=Path('_site'))
     args = p.parse_args()
     build(args.root, args.output)
+

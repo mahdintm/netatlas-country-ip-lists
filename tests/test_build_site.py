@@ -62,6 +62,35 @@ class BuildSiteTests(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertEqual((self.output / path).read_bytes(), (self.root / path).read_bytes())
 
+    def test_build_rejects_omitted_download_from_manifest(self):
+        path = self.root / 'countries/index.json'
+        manifest = json.loads(path.read_text(encoding='utf-8'))
+        missing = manifest['countries']['CI']['files'].pop('ipv6.cidr')
+        (self.root / missing).unlink()
+        path.write_text(json.dumps(manifest), encoding='utf-8')
+
+        with self.assertRaisesRegex(ValueError, r'CI: missing manifest download ipv6\.cidr'):
+            build(self.root, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_build_rejects_noncanonical_download_path(self):
+        path = self.root / 'countries/index.json'
+        manifest = json.loads(path.read_text(encoding='utf-8'))
+        manifest['countries']['CI']['files']['ipv6.cidr'] = self.files['ipv4.cidr']
+        path.write_text(json.dumps(manifest), encoding='utf-8')
+
+        with self.assertRaisesRegex(ValueError, r'CI: unexpected path for ipv6\.cidr'):
+            build(self.root, self.output)
+
+    def test_build_rejects_noncanonical_routeros_path(self):
+        path = self.root / 'countries/index.json'
+        manifest = json.loads(path.read_text(encoding='utf-8'))
+        manifest['countries']['CI']['routeros'] = self.files['ipv4.rsc']
+        path.write_text(json.dumps(manifest), encoding='utf-8')
+
+        with self.assertRaisesRegex(ValueError, 'CI: unexpected combined RouterOS path'):
+            build(self.root, self.output)
+
     def test_build_reports_missing_combined_routeros_download(self):
         (self.root / self.routeros).unlink()
 
@@ -73,3 +102,4 @@ class BuildSiteTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
