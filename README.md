@@ -105,6 +105,12 @@ python3 build_site.py      # Static download portal in _site/
 
 No external Python libraries required. Generated files normalize addresses and do not copy volatile source timestamps; CIDR files intentionally contain only prefixes. The manifest and JSON files link back to NetAtlas. The data describes network allocations, not guaranteed physical geography.
 
+### Check snapshot freshness after a failed sync
+
+If the source temporarily fails DNS resolution or an HTTP read times out, the downloader makes up to three attempts per request. If all attempts fail, the sync exits unsuccessfully before publishing a new dataset. The previous successful download portal remains available, but its data may be stale. A green `test` job alone does not establish freshness.
+
+Before a firewall update, check the [workflow history](https://github.com/mahdintm/netatlas-country-ip-lists/actions/workflows/get.yml) for the latest successful `sync` and `deploy` jobs. A successful scheduled run with no data changes may not create a commit, so commit time alone is not a reliable freshness indicator. For persistent failures, check DNS and HTTPS reachability to `netatlas.negincloud.com` from the affected environment; do not treat a runner's DNS or timeout error as proof of a server-wide outage. Keep the last known-good snapshot until a successful sync and validation are confirmed.
+
 ## Source and credits
 
 ![NetAtlas Daily Auto-Sync Architecture](docs/netatlas-architecture-flow.jpg)

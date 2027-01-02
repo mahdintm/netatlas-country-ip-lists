@@ -1,8 +1,10 @@
 import json
 from pathlib import Path
+import socket
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, call, patch
+from urllib.error import URLError
 
 import sync
 
@@ -70,6 +72,46 @@ class SyncTests(unittest.TestCase):
                     sync.sync_all(root, 1)
             self.assertEqual((root / 'list.rsc').read_text(), 'known-good')
             self.assertFalse((root / 'countries').exists())
+
+    def test_fetch_recovers_after_temporary_dns_error_and_timeout(self):
+        response = MagicMock()
+        response.status = 200
+        response.geturl.return_value = sync.INDEX
+        response.read.return_value = b'valid catalog'
+        response.__enter__.return_value = response
+        errors = [URLError(socket.gaierror(socket.EAI_AGAIN, 'Temporary failure in name resolution')),
+                  TimeoutError('The read operation timed out'), response]
+        with patch('sync.urllib.request.urlopen', side_effect=errors) as urlopen, \
+                patch('sync.time.sleep') as sleep:
+            self.assertEqual(sync.fetch(sync.INDEX), 'valid catalog')
+        self.assertEqual(urlopen.call_count, 3)
+        self.assertEqual(sleep.call_args_list, [call(1), call(2)])
+        self.assertTrue(all(c.args[0].full_url == sync.INDEX and c.kwargs['timeout'] == 30
+                            for c in urlopen.call_args_list))
+
+    def test_exhausted_catalog_retries_preserve_published_snapshot(self):
+        errors = (URLError(socket.gaierror(socket.EAI_AGAIN, 'Temporary failure in name resolution')),
+                  TimeoutError('The read operation timed out'))
+        for error in errors:
+            with self.subTest(error=error), tempfile.TemporaryDirectory() as d:
+                root = Path(d)
+                previous = {'list.rsc': b'known-good-routeros\n',
+                            'countries/index.json': b'{"countries":{"IR":{}}}\n',
+                            'countries/IR/ipv4.cidr': b'192.0.2.0/24\n'}
+                for name, content in previous.items():
+                    path = root / name
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_bytes(content)
+                with patch('sync.urllib.request.urlopen', side_effect=error) as urlopen, \
+                        patch('sync.time.sleep') as sleep, patch('sync.download') as download, \
+                        patch('sync.write_atomic') as write:
+                    with self.assertRaisesRegex(RuntimeError, r'could not fetch https://netatlas\.negincloud\.com/downloads'):
+                        sync.sync_all(root, 1)
+                    download.assert_not_called()
+                    write.assert_not_called()
+                self.assertEqual(urlopen.call_count, 3)
+                self.assertEqual(sleep.call_args_list, [call(1), call(2)])
+                self.assertEqual({name: (root / name).read_bytes() for name in previous}, previous)
 
     def test_manifest_loss_keeps_previous(self):
         with tempfile.TemporaryDirectory() as d:
